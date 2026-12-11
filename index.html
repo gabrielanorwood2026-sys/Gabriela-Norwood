@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Gabriela Norwood – Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Fraunces:wght@700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -32,7 +32,7 @@
     html { scroll-behavior: smooth; }
 
     body {
-      font-family: 'Nunito', sans-serif;
+      font-family: 'Inter', sans-serif;
       background: var(--cream);
       color: var(--charcoal);
       overflow-x: hidden;
@@ -49,16 +49,16 @@
       padding: 0.9rem 2.5rem;
     }
     .nav-logo {
-      font-family: 'Nunito', sans-serif;
-      font-size: 1.05rem; font-weight: 800;
+      font-family: 'Inter', sans-serif;
+      font-size: 1.05rem; font-weight: 600;
       color: var(--charcoal); text-decoration: none;
       letter-spacing: -0.01em;
     }
     .nav-links { display: flex; gap: 0.4rem; }
     .nav-links a {
-      text-decoration: none; font-size: 1rem; font-weight: 700;
+      text-decoration: none; font-size: 1rem; font-weight: 600;
       color: var(--charcoal); padding: 0.45rem 1rem;
-      border-radius: 50px; transition: background 0.2s, color 0.2s;
+      border-radius: 4px; transition: background 0.2s, color 0.2s;
     }
     .nav-links a:hover { background: var(--sky); color: var(--blue-dark); }
     .nav-links a.active-nav { background: var(--blue); color: #fff; }
@@ -120,7 +120,7 @@
     .hero-card h1 {
       font-family: 'Fraunces', serif;
       font-size: clamp(1.5rem, 2.5vw, 2rem);
-      font-weight: 900; line-height: 1.1;
+      font-weight: 600; line-height: 1.1;
       color: var(--charcoal); margin-bottom: 0.6rem;
     }
     .hero-card h1 span { color: var(--blue-dark); }
@@ -139,14 +139,14 @@
       font-weight: 600;
     }
     .hero-card .welcome {
-      font-weight: 800; color: var(--blue-dark); font-size: 0.9rem;
+      font-weight: 600; color: var(--blue-dark); font-size: 0.9rem;
       margin-top: 0.4rem;
     }
     .hero-cta {
       display: inline-block; margin-top: 0.8rem;
       background: var(--blue); color: #fff;
-      padding: 0.6rem 1.4rem; border-radius: 50px;
-      font-weight: 800; font-size: 0.85rem;
+      padding: 0.6rem 1.4rem; border-radius: 4px;
+      font-weight: 600; font-size: 0.85rem;
       text-decoration: none; transition: background 0.2s, transform 0.2s;
     }
     .hero-cta:hover { background: var(--blue-dark); transform: translateY(-2px); }
@@ -159,7 +159,7 @@
     .section-title {
       font-family: 'Fraunces', serif;
       font-size: clamp(1.7rem, 3vw, 2.4rem);
-      font-weight: 900; text-align: center;
+      font-weight: 600; text-align: center;
       color: var(--charcoal); margin-bottom: 2.5rem;
     }
     .section-title span { color: var(--blue-dark); }
@@ -196,7 +196,7 @@
     }
     /* Year box sits centered on the line */
     .year-label {
-      font-family: 'Nunito', sans-serif; font-size: 1.05rem; font-weight: 800;
+      font-family: 'Inter', sans-serif; font-size: 1.05rem; font-weight: 600;
       color: var(--charcoal); background: var(--cream);
       padding: 0.35rem 0.75rem; border: 2px solid var(--charcoal);
       border-radius: 10px;
@@ -303,13 +303,13 @@
     }
     .proj-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .proj-info { padding: 1.15rem 1.25rem 1.3rem; }
-    .proj-info h3 { font-family: 'Fraunces', serif; font-size: 1.05rem; font-weight: 700; margin-bottom: 0.35rem; }
+    .proj-info h3 { font-family: 'Fraunces', serif; font-size: 1.05rem; font-weight: 600; margin-bottom: 0.35rem; }
     .proj-info p { font-size: 0.84rem; color: var(--gray); line-height: 1.6; }
 
     .see-all-btn {
       display: block; width: fit-content; margin: 2.2rem auto 0;
       background: var(--blue); color: #fff; padding: 0.75rem 2.2rem;
-      border-radius: 50px; font-weight: 800; font-size: 0.9rem;
+      border-radius: 4px; font-weight: 600; font-size: 0.9rem;
       text-decoration: none; transition: background 0.2s, transform 0.2s;
     }
     .see-all-btn:hover { background: var(--blue-dark); transform: translateY(-2px); }
@@ -324,15 +324,15 @@
       display: flex; align-items: center; justify-content: center;
       flex-wrap: wrap; gap: 2rem; margin-top: 0.6rem;
     }
-    .footer-links a { color: var(--sky-mid); text-decoration: none; font-weight: 700; }
+    .footer-links a { color: var(--sky-mid); text-decoration: none; font-weight: 600; }
     .footer-links a:hover { text-decoration: underline; }
     .footer-btn {
       background: transparent;
       border: 2px solid var(--sky-mid);
       color: var(--sky-mid) !important;
       padding: 0.3rem 1rem;
-      border-radius: 50px;
-      font-weight: 800 !important;
+      border-radius: 4px;
+      font-weight: 600 !important;
       font-size: 0.88rem;
       text-decoration: none !important;
       transition: background 0.2s, color 0.2s;
@@ -348,7 +348,7 @@
     ══════════════════════════════════ */
     .projects-page-wrap { background: var(--cream); min-height: 100vh; padding-bottom: 5rem; }
     .projects-page-header { text-align: center; padding: 3.5rem 2rem 1.5rem; }
-    .projects-page-header h1 { font-family: 'Fraunces', serif; font-size: 2.4rem; font-weight: 900; color: var(--charcoal); }
+    .projects-page-header h1 { font-family: 'Fraunces', serif; font-size: 2.4rem; font-weight: 600; color: var(--charcoal); }
 
     /* Filter tabs */
     .filter-tabs {
@@ -356,10 +356,10 @@
       gap: 0.5rem; padding: 0 2rem 2.5rem;
     }
     .filter-tab {
-      padding: 0.45rem 1.2rem; border-radius: 50px;
+      padding: 0.45rem 1.2rem; border-radius: 4px;
       border: 2px solid var(--light-gray);
-      background: var(--white); font-family: 'Nunito', sans-serif;
-      font-size: 0.85rem; font-weight: 700; color: var(--gray);
+      background: var(--white); font-family: 'Inter', sans-serif;
+      font-size: 0.85rem; font-weight: 600; color: var(--gray);
       cursor: pointer; transition: all 0.18s;
     }
     .filter-tab:hover { border-color: var(--blue); color: var(--blue); }
@@ -403,7 +403,7 @@
     }
     .big-proj-card:hover .card-overlay { opacity: 1; }
     .card-overlay-text {
-      color: #fff; font-size: 0.85rem; font-weight: 700; line-height: 1.3;
+      color: #fff; font-size: 0.85rem; font-weight: 600; line-height: 1.3;
     }
     .big-proj-card[data-hidden="true"] { display: none; }
 
@@ -418,7 +418,7 @@
     .about-page-label {
       text-align: center; padding: 3rem 0 0;
       font-size: 1.4rem; letter-spacing: 0.14em;
-      text-transform: uppercase; color: var(--charcoal); font-weight: 700;
+      text-transform: uppercase; color: var(--charcoal); font-weight: 600;
     }
     /* Single column: collage centered */
     .about-inner {
@@ -579,7 +579,7 @@
     .orbit-photo:hover .orbit-photo-overlay { opacity: 1; }
     .orbit-photo-overlay p {
       font-size: 0.68rem;
-      font-weight: 700;
+      font-weight: 600;
       line-height: 1.45;
       color: var(--charcoal);
       margin: 0;
@@ -607,7 +607,7 @@
       padding: 1.1rem 3rem; font-size: 0.84rem;
       color: var(--charcoal); flex-wrap: wrap; gap: 0.5rem; font-weight: 600;
     }
-    .about-footer a { color: var(--blue-dark); text-decoration: none; font-weight: 800; }
+    .about-footer a { color: var(--blue-dark); text-decoration: none; font-weight: 600; }
     .about-footer a:hover { text-decoration: underline; }
 
     @media (max-width: 820px) {
@@ -623,7 +623,7 @@
     ══════════════════════════════════ */
     .back-btn {
       display: inline-flex; align-items: center;
-      color: var(--blue); font-size: 1.6rem; font-weight: 800;
+      color: var(--blue); font-size: 1.6rem; font-weight: 600;
       cursor: pointer; background: none; border: none; padding: 0;
       margin-bottom: 0.6rem; margin-top: -0.5rem;
       text-decoration: none; line-height: 1;
@@ -634,8 +634,8 @@
     .tag-list { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 1.1rem; }
     .tag {
       background: var(--sky); color: var(--blue-dark);
-      font-size: 0.75rem; font-weight: 800; padding: 0.28rem 0.85rem;
-      border-radius: 50px;
+      font-size: 0.75rem; font-weight: 600; padding: 0.28rem 0.85rem;
+      border-radius: 4px;
     }
 
     /* ══════════════════════════════════
@@ -659,12 +659,12 @@
     }
     .cvs-meta { display: flex; flex-direction: column; gap: 0.25rem; margin-bottom: 1rem; }
     .cvs-meta span {
-      font-size: 0.75rem; color: var(--charcoal); font-weight: 800;
+      font-size: 0.75rem; color: var(--charcoal); font-weight: 600;
       letter-spacing: 0.08em; text-transform: uppercase;
     }
     .cvs-hero h1 {
       font-family: 'Fraunces', serif; font-size: clamp(2rem, 4vw, 3.2rem);
-      font-weight: 900; line-height: 1.1; color: var(--charcoal); margin-bottom: 0.9rem;
+      font-weight: 600; line-height: 1.1; color: var(--charcoal); margin-bottom: 0.9rem;
     }
     .cvs-hero .lead {
       font-size: 0.93rem; line-height: 1.75; color: var(--gray); max-width: 480px;
@@ -697,7 +697,7 @@
       margin: 2.5rem 0;
     }
     .final-prototypes h2 {
-      font-family: 'Fraunces', serif; font-size: 1.5rem; font-weight: 900;
+      font-family: 'Fraunces', serif; font-size: 1.5rem; font-weight: 600;
       color: var(--charcoal); margin-bottom: 1rem;
       border-left: 4px solid var(--blue); padding-left: 0.75rem;
     }
@@ -715,11 +715,11 @@
 
     .project-body { max-width: 900px; margin: 0 auto; padding: 4rem 2rem; }
     .project-body h2 {
-      font-family: 'Fraunces', serif; font-size: 1.5rem; font-weight: 900;
+      font-family: 'Fraunces', serif; font-size: 1.5rem; font-weight: 600;
       margin: 2.5rem 0 1rem; color: var(--charcoal);
       border-left: 4px solid var(--blue); padding-left: 0.75rem;
     }
-    .project-body h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; font-weight: 700; margin: 1.8rem 0 0.6rem; }
+    .project-body h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; font-weight: 600; margin: 1.8rem 0 0.6rem; }
     .project-body p { font-size: 0.94rem; line-height: 1.85; color: #444; margin-bottom: 1rem; }
     .project-body ul { margin: 0.5rem 0 1rem 1.5rem; }
     .project-body ul li { font-size: 0.9rem; line-height: 1.7; color: #444; margin-bottom: 0.3rem; }
@@ -752,8 +752,8 @@
     .step-block .step-num {
       position: absolute; top: -14px; left: 1.5rem;
       background: var(--blue); color: #fff;
-      font-size: 0.7rem; font-weight: 800; letter-spacing: 0.1em;
-      text-transform: uppercase; padding: 0.2rem 0.8rem; border-radius: 50px;
+      font-size: 0.7rem; font-weight: 600; letter-spacing: 0.1em;
+      text-transform: uppercase; padding: 0.2rem 0.8rem; border-radius: 4px;
     }
     .step-block h3 { margin-top: 0.5rem; }
 
@@ -761,11 +761,11 @@
     .prototype-card { background: var(--white); border: 1px solid var(--light-gray); border-radius: var(--radius-md); padding: 1.2rem; text-align: center; }
     .prototype-card .proto-img { width: 100%; height: 140px; background: var(--sky); border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; font-size: 0.8rem; color: var(--blue-dark); margin-bottom: 0.75rem; }
     .prototype-card .proto-img img { width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius-sm); }
-    .prototype-card h4 { font-family: 'Fraunces', serif; font-size: 0.95rem; font-weight: 700; margin-bottom: 0.3rem; }
+    .prototype-card h4 { font-family: 'Fraunces', serif; font-size: 0.95rem; font-weight: 600; margin-bottom: 0.3rem; }
     .prototype-card p { font-size: 0.78rem; color: var(--gray); line-height: 1.5; margin: 0; }
 
     .eval-row { display: flex; align-items: center; gap: 1rem; margin-bottom: 0.7rem; }
-    .eval-label { font-size: 0.82rem; min-width: 165px; color: var(--charcoal); font-weight: 700; }
+    .eval-label { font-size: 0.82rem; min-width: 165px; color: var(--charcoal); font-weight: 600; }
     .eval-bar-wrap { flex: 1; height: 8px; background: var(--light-gray); border-radius: 4px; position: relative; }
     .eval-bar { height: 100%; border-radius: 4px; background: var(--blue); }
     .eval-dot { position: absolute; top: 50%; transform: translateY(-50%); width: 14px; height: 14px; background: #e74c3c; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 0 1px #e74c3c; }
@@ -780,16 +780,16 @@
     }
     .report-cta h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; margin-bottom: 0.4rem; }
     .report-cta p { font-size: 0.88rem; color: var(--gray); margin-bottom: 0; }
-    .report-cta a { display: inline-block; background: var(--blue); color: #fff; padding: 0.55rem 1.8rem; border-radius: 50px; text-decoration: none; font-weight: 800; font-size: 0.88rem; margin-top: 0.75rem; transition: background 0.2s; }
+    .report-cta a { display: inline-block; background: var(--blue); color: #fff; padding: 0.55rem 1.8rem; border-radius: 4px; text-decoration: none; font-weight: 600; font-size: 0.88rem; margin-top: 0.75rem; transition: background 0.2s; }
     .report-cta a:hover { background: var(--blue-dark); }
 
     /* Generic project detail */
     .project-detail { max-width: 860px; margin: 0 auto; padding: 5rem 2rem; }
-    .project-detail h1 { font-family: 'Fraunces', serif; font-size: 2.2rem; font-weight: 900; margin-bottom: 1rem; }
+    .project-detail h1 { font-family: 'Fraunces', serif; font-size: 2.2rem; font-weight: 600; margin-bottom: 1rem; }
     .project-detail .subtitle { font-size: 1rem; color: var(--gray); margin-bottom: 2rem; line-height: 1.7; }
     .project-detail-img { width: 100%; height: 360px; border-radius: var(--radius-md); background: var(--light-gray); margin-bottom: 2rem; display: flex; align-items: center; justify-content: center; color: var(--gray); font-size: 0.9rem; overflow: hidden; }
     .project-detail-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .project-detail h2 { font-family: 'Fraunces', serif; font-size: 1.35rem; font-weight: 700; margin: 2rem 0 0.75rem; }
+    .project-detail h2 { font-family: 'Fraunces', serif; font-size: 1.35rem; font-weight: 600; margin: 2rem 0 0.75rem; }
     .project-detail p { font-size: 0.94rem; line-height: 1.8; color: #444; margin-bottom: 1rem; }
 
     /* ── CVS STAT STRIP ── */
@@ -801,8 +801,8 @@
       background: var(--sky); border-radius: var(--radius-md);
       padding: 1.2rem; text-align: center;
     }
-    .stat-num { display: block; font-family: 'Fraunces', serif; font-size: 2rem; font-weight: 900; color: var(--blue-dark); }
-    .stat-label { display: block; font-size: 0.78rem; font-weight: 700; color: var(--gray); margin-top: 0.2rem; }
+    .stat-num { display: block; font-family: 'Fraunces', serif; font-size: 2rem; font-weight: 600; color: var(--blue-dark); }
+    .stat-label { display: block; font-size: 0.78rem; font-weight: 600; color: var(--gray); margin-top: 0.2rem; }
 
     /* ── CVS PROBLEM CALLOUT ── */
     .cvs-problem {
@@ -812,8 +812,8 @@
       margin-bottom: 2.5rem;
     }
     .cvs-problem-icon { font-size: 2.5rem; flex-shrink: 0; }
-    .cvs-problem-label { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--coral); margin-bottom: 0.3rem; }
-    .cvs-problem-text { font-size: 0.95rem; font-weight: 700; color: var(--charcoal); line-height: 1.6; margin: 0; }
+    .cvs-problem-label { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--coral); margin-bottom: 0.3rem; }
+    .cvs-problem-text { font-size: 0.95rem; font-weight: 600; color: var(--charcoal); line-height: 1.6; margin: 0; }
 
     /* ── CVS EXPANDABLE STEP CARDS ── */
     .cvs-steps { display: flex; flex-direction: column; gap: 0.8rem; margin-bottom: 2.5rem; }
@@ -830,11 +830,11 @@
     }
     .step-pill {
       background: var(--blue); color: #fff;
-      font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em;
+      font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em;
       text-transform: uppercase; padding: 0.25rem 0.75rem;
-      border-radius: 50px; flex-shrink: 0;
+      border-radius: 4px; flex-shrink: 0;
     }
-    .cvs-step-front h3 { font-family: 'Fraunces', serif; font-size: 1.05rem; font-weight: 900; margin: 0; flex: 1; }
+    .cvs-step-front h3 { font-family: 'Fraunces', serif; font-size: 1.05rem; font-weight: 600; margin: 0; flex: 1; }
     .cvs-step-front p { font-size: 0.8rem; color: var(--gray); margin: 0; flex: 2; }
     .step-arrow { font-size: 1rem; color: var(--blue); transition: transform 0.25s; flex-shrink: 0; }
     .cvs-step-card.open .step-arrow { transform: rotate(180deg); }
@@ -885,7 +885,7 @@
       border: 1.5px solid var(--light-gray);
       gap: 0.5rem; text-align: center;
     }
-    .proto-flip-front h4 { font-family: 'Fraunces', serif; font-size: 0.95rem; font-weight: 900; margin: 0; }
+    .proto-flip-front h4 { font-family: 'Fraunces', serif; font-size: 0.95rem; font-weight: 600; margin: 0; }
     .proto-flip-front p { font-size: 0.78rem; color: var(--gray); margin: 0; }
     .proto-img-box {
       width: 100%; height: 160px; min-height: unset !important;
@@ -905,16 +905,74 @@
       transform: rotateY(180deg);
       gap: 0.5rem; text-align: left; align-items: stretch;
     }
-    .proto-flip-back h4 { font-family: 'Fraunces', serif; font-size: 1rem; font-weight: 900; color: #fff; margin: 0 0 0.5rem; text-align: center; }
+    .proto-flip-back h4 { font-family: 'Fraunces', serif; font-size: 1rem; font-weight: 600; color: #fff; margin: 0 0 0.5rem; text-align: center; }
     .proto-flip-back .eval-row { margin-bottom: 0.4rem; }
     .proto-flip-back .eval-bar-wrap { background: rgba(255,255,255,0.2); }
     .proto-flip-back .eval-bar { background: #fff; }
-    .eval-label-sm { font-size: 0.7rem; min-width: 110px; color: rgba(255,255,255,0.9); font-weight: 700; }
+    .eval-label-sm { font-size: 0.7rem; min-width: 110px; color: rgba(255,255,255,0.9); font-weight: 600; }
 
     @media (max-width: 700px) {
       .cvs-stats { grid-template-columns: repeat(2,1fr); }
       .proto-carousel { grid-template-columns: repeat(2,1fr); }
     }
+
+/* ═══ PROFESSIONAL REFRESH (overrides) ═══ */
+:root{--sky:#e6eff7;--sky-mid:#b9d3ea;--blue:#2f6db0;--blue-dark:#1b4b80;--cream:#faf9f6;--warm-tan:#f2efe9;--sage:#a9bd95;--sage-light:#e6eddd;--coral:#b8643c;--charcoal:#1c2430;--gray:#5d6673;--light-gray:#e3e0d9;--radius-sm:4px;--radius-md:6px;--radius-lg:8px}
+body{font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,.section-title{font-family:'Fraunces',serif;letter-spacing:-.015em;font-weight:500}
+nav{padding:1.1rem 3rem;background:rgba(250,249,246,.92)}
+.nav-logo{font-family:'Fraunces',serif;font-size:1.15rem;font-weight:500}
+.nav-links{gap:2rem}
+.nav-links a{font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:.35rem 0;border-radius:0;border-bottom:1px solid transparent;color:var(--gray)}
+.nav-links a:hover{background:none;color:var(--charcoal);border-bottom-color:var(--charcoal)}
+.nav-links a.active-nav{background:none;color:var(--charcoal);border-bottom-color:var(--blue)}
+.hero-card{left:4rem;right:auto;bottom:4rem;max-width:560px;padding:2.4rem 2.6rem;border-radius:var(--radius-md);background:rgba(250,249,246,.94);border-left:3px solid var(--blue);box-shadow:0 20px 60px rgba(20,30,45,.14)}
+.hero-card h1{font-size:clamp(2rem,3.4vw,2.9rem);font-weight:500;margin-bottom:1rem}
+.hero-card h1 span{font-style:italic}
+.hero-card p,.hero-card p:first-of-type,.hero-card p:nth-of-type(2){font-size:.95rem;font-weight:400;line-height:1.7;color:var(--gray)}
+.hero-card .welcome{font-size:.72rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-dark)}
+.hero-cta,.see-all-btn,.report-cta a{border-radius:2px;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;padding:.85rem 1.8rem}
+@media(max-width:700px){.hero-card{left:1rem;right:1rem;bottom:1.5rem;padding:1.5rem}nav{padding:1rem 1.25rem}.nav-links{gap:1rem}}
+.section-title{font-size:clamp(1.8rem,3vw,2.5rem)!important}
+.section-title::after{content:'';display:block;width:36px;height:2px;background:var(--blue);margin:1rem auto 0}
+#journey-bubble{border-radius:var(--radius-md)!important;box-shadow:none!important;border:1px solid var(--light-gray)!important;border-left:3px solid var(--blue)!important;padding:2rem 2.6rem!important}
+#journey-bubble p{text-align:left!important;font-size:1rem!important;line-height:1.85!important;color:var(--gray)!important}
+.timeline-scroll{padding:3rem 5rem;background:transparent;border-top:1px solid var(--light-gray);border-bottom:1px solid var(--light-gray);gap:3rem}
+.timeline-line{height:1px;background:var(--blue)}
+.year-label{font-family:'Fraunces',serif;font-size:1.1rem;font-weight:500;color:#fff;background:var(--charcoal);border:0;border-radius:2px;padding:.4rem .9rem;letter-spacing:.04em}
+.timeline-events-col{display:block;width:calc(200px + (var(--n) - 1)*110px);height:300px}
+.timeline-events-col::before,.timeline-events-col::after{display:none}
+.timeline-event{position:absolute;left:calc(var(--i)*110px);width:200px;margin:0!important;border-radius:var(--radius-sm);border:1px solid var(--light-gray);border-top:2px solid var(--blue);padding:.8rem .9rem;font-size:.82rem;font-weight:500;text-align:left;box-shadow:0 1px 3px rgba(20,30,45,.05)}
+.timeline-event.t{border-top-color:var(--coral)}
+.timeline-event.above{bottom:calc(50% + 26px)}
+.timeline-event.below{top:calc(50% + 26px)}
+.timeline-event::before{content:'';position:absolute;left:50%;width:1px;height:26px;background:var(--blue)}
+.timeline-event.above::before{top:100%}
+.timeline-event.below::before{bottom:100%}
+.timeline-event[data-icon]::after{display:none}
+.timeline-event.clickable:hover{background:var(--charcoal);color:#fff;transform:translateY(-2px)}
+#home-projects{padding:5rem 2rem}
+.proj-card{border-radius:var(--radius-md);box-shadow:0 1px 3px rgba(20,30,45,.06)}
+.proj-card:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(20,30,45,.12)}
+.proj-info h3{font-weight:500;font-size:1.15rem}
+.big-proj-card{border-radius:var(--radius-md);box-shadow:none}
+.big-proj-card:hover{transform:scale(1.02);box-shadow:0 14px 34px rgba(20,30,45,.16)}
+.filter-tab{border-radius:2px;border:1px solid var(--light-gray);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;padding:.55rem 1.1rem}
+.filter-tab.active{background:var(--charcoal);border-color:var(--charcoal)}
+.tag{border-radius:2px;background:transparent;border:1px solid var(--blue);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase}
+.cvs-hero{background:var(--sky)}
+.cvs-hero-img{border-radius:var(--radius-md);box-shadow:0 12px 36px rgba(20,30,45,.1)}
+.cvs-meta span{font-size:.7rem;letter-spacing:.16em;color:var(--blue-dark)}
+.project-body h2,.final-prototypes h2{border-left:0;padding-left:0;border-bottom:1px solid var(--light-gray);padding-bottom:.6rem}
+.cvs-problem,.problem-statement{background:var(--warm-tan);border-left:3px solid var(--coral);border-radius:var(--radius-md)}
+.cvs-problem-icon{display:none}
+.step-pill,.step-num{border-radius:2px;background:var(--charcoal)}
+.step-blurb{font-style:normal}
+.img-placeholder{background:var(--warm-tan);border:1px dashed var(--light-gray)}
+footer{padding:4rem 2rem}
+footer h2{font-size:1.9rem}
+.footer-btn{border:1px solid rgba(255,255,255,.35);color:#fff!important;border-radius:2px;font-size:.78rem;letter-spacing:.06em;padding:.65rem 1.3rem}
+.footer-btn:hover{background:#fff!important;color:var(--charcoal)!important}
   </style>
 </head>
 <body>
@@ -937,17 +995,17 @@
     
       <img src="IMG_6174.jpg" alt="Gabriela Norwood">
     <div class="hero-placeholder">
-      <span>📸</span>
+      <span></span>
       <strong>Add your full-width photo here!</strong>
       <small>Replace &lt;div class="hero-placeholder"&gt; with &lt;img src="your-photo.jpg"&gt;</small>
     </div>
 
     <!-- Text card overlaid on photo -->
     <div class="hero-card">
-      <h1>Hi! My name is <span>Gabriela Norwood!</span></h1>
-      <p>I'm a dual degree <span style="color:var(--blue-dark);font-weight:800;">Manufacturing &amp; Design Engineering and Theatre</span> 4th year student from Northwestern University.</p>
-      <p>I believe <a href="#" onclick="showPage('home-page');setTimeout(()=>document.getElementById('journey-bubble').scrollIntoView({behavior:'smooth'}),50);return false;" style="color:inherit;text-decoration:none;font-weight:800;transition:color 0.2s;" onmouseover="this.style.color='var(--blue-dark)'" onmouseout="this.style.color='inherit'">curiosity and storytelling are the foundations of successful product design and development</a>.</p>
-      <p class="welcome">Welcome to my portfolio! 🎉</p>
+      <h1>Gabriela <span>Norwood</span></h1>
+      <p>I'm a dual degree <span style="color:var(--blue-dark);font-weight: 600;">Manufacturing &amp; Design Engineering and Theatre</span> 4th year student from Northwestern University.</p>
+      <p>I believe <a href="#" onclick="showPage('home-page');setTimeout(()=>document.getElementById('journey-bubble').scrollIntoView({behavior:'smooth'}),50);return false;" style="color:inherit;text-decoration:none;font-weight: 600;transition:color 0.2s;" onmouseover="this.style.color='var(--blue-dark)'" onmouseout="this.style.color='inherit'">curiosity and storytelling are the foundations of successful product design and development</a>.</p>
+      <p class="welcome">Welcome to my portfolio! </p>
       <a href="#" class="hero-cta" onclick="showAllProjects();return false;">See My Work →</a>
     </div>
   </div>
@@ -965,37 +1023,41 @@
 
         <div class="timeline-group">
           <div class="timeline-mid"><div class="year-label">2022</div></div>
-          <div class="timeline-events-col">
-            <div class="timeline-event above clickable" data-icon="⚙️" onclick="showPage('about-page')">Joined ASME Executive Board</div>
-            <div class="timeline-event below clickable" data-icon="🎓" onclick="showPage('about-page')">Start at Northwestern University</div>
+          <div class="timeline-events-col" style="--n:2">
+            <div class="timeline-event above clickable" style="--i:0" onclick="showPage('about-page')">Start at Northwestern University</div>
+            <div class="timeline-event below clickable" style="--i:1" onclick="showPage('about-page')">Joined ASME Executive Board</div>
           </div>
         </div>
         <div class="timeline-group">
           <div class="timeline-mid"><div class="year-label">2023</div></div>
-          <div class="timeline-events-col">
-            <div class="timeline-event above clickable" data-icon="🥯" onclick="showProject('bagel')">Bagel Slicer Whitespace Project</div>
-            <div class="timeline-event below clickable" data-icon="🏡" onclick="showProject('wagner')">Wagner Historical Farm House Project</div>
+          <div class="timeline-events-col" style="--n:3">
+            <div class="timeline-event above clickable" style="--i:0" onclick="showProject('wagner')">Wagner Historical Farm House Project</div>
+            <div class="timeline-event below clickable" style="--i:1" onclick="showProject('bagel')">Bagel Slicer Whitespace Project</div>
+            <div class="timeline-event above clickable t" style="--i:2" onclick="showProject('revolutionists')">Theatre: The Revolutionists Play</div>
           </div>
         </div>
         <div class="timeline-group">
           <div class="timeline-mid"><div class="year-label">2024</div></div>
-          <div class="timeline-events-col">
-            <div class="timeline-event above clickable" data-icon="🏕️" onclick="showPage('about-page')">Engineering Summer Camp Instructor</div>
-            <div class="timeline-event below clickable" data-icon="🥚" onclick="showProject('egg')">Egg Manipulator Project</div>
+          <div class="timeline-events-col" style="--n:2">
+            <div class="timeline-event above clickable" style="--i:0" onclick="showProject('egg')">Egg Manipulator Project</div>
+            <div class="timeline-event below clickable" style="--i:1" onclick="showPage('about-page')">Engineering Summer Camp Instructor</div>
           </div>
         </div>
         <div class="timeline-group">
           <div class="timeline-mid"><div class="year-label">2025</div></div>
-          <div class="timeline-events-col">
-            <div class="timeline-event above clickable" data-icon="💡" onclick="showProject('focal')">Summer Internship with Focal Point</div>
-            <div class="timeline-event below clickable" data-icon="🧪" onclick="showProject('cvs')">6-month Co-Op with Marks by SGS &amp; Co</div>
+          <div class="timeline-events-col" style="--n:2">
+            <div class="timeline-event above clickable" style="--i:0" onclick="showProject('cvs')">6-month Co-Op with Marks by SGS &amp; Co</div>
+            <div class="timeline-event below clickable" style="--i:1" onclick="showProject('focal')">Summer Internship with Focal Point</div>
           </div>
         </div>
         <div class="timeline-group">
           <div class="timeline-mid"><div class="year-label">2026</div></div>
-          <div class="timeline-events-col">
-            <div class="timeline-event above clickable" data-icon="🐢" onclick="showProject('turtles')">Snapping Turtles Project</div>
-            <div class="timeline-event below clickable" data-icon="🎭" onclick="showProject('theatre1')">The Winter Guard Play Scenic Design</div>
+          <div class="timeline-events-col" style="--n:5">
+            <div class="timeline-event above clickable t" style="--i:0" onclick="showProject('theatre2')">The Winter Guard Play Scenic Design</div>
+            <div class="timeline-event below clickable" style="--i:1" onclick="showProject('turtles')">Snapping Turtles Project</div>
+            <div class="timeline-event above clickable" style="--i:2" onclick="showProject('techo')">TECHO Argentina Summer Internship</div>
+            <div class="timeline-event below clickable t" style="--i:3" onclick="showProject('dancenation')">Theatre: Dance Nation Play</div>
+            <div class="timeline-event above clickable t" style="--i:4" onclick="showProject('sisyphus')">Theatre: One Must Imagine Sisyphus Play</div>
           </div>
         </div>
       </div>
@@ -1023,7 +1085,7 @@
   </section>
 
   <footer id="site-footer">
-    <h2>Let's Connect! 👋</h2>
+    <h2>Let's Connect! </h2>
     <div class="footer-links">
       <a href="your-resume.pdf" target="_blank" class="footer-btn">Resume</a>
       <a href="mailto:gabrielanorwood2026@u.northwestern.edu" class="footer-btn">gabrielanorwood2026@u.northwestern.edu</a>
@@ -1086,6 +1148,11 @@
         <div class="card-overlay"><div class="card-overlay-text">Snapping Turtles</div></div>
       </div>
 
+      <div class="big-proj-card" onclick="showProject('techo')" data-cat="">
+        <div class="card-empty"><small>TECHO Argentina Summer Internship<br><em>Add your photo</em></small></div>
+        <div class="card-overlay"><div class="card-overlay-text">TECHO Argentina Summer Internship</div></div>
+      </div>
+
       <!-- Row 2 — hidden but not deleted -->
       <div class="big-proj-card" onclick="showProject('wagner')" data-cat="storytelling" style="display:none;">
         <img src="Wagner Farm House Interior Simulation.png" alt="Wagner Farm House">
@@ -1099,17 +1166,29 @@
         <div class="card-overlay"><div class="card-overlay-text">Focal Point Internship</div></div>
       </div>
 
-      <div class="big-proj-card" onclick="showProject('theatre1')" data-cat="theatre storytelling" style="display:none;">
+      <div class="big-proj-card" onclick="showProject('theatre2')" data-cat="theatre storytelling" style="display:none;">
         <img src="Opening Card Theatre.jpg" alt="Image of Theatre Set">
         <div class="card-overlay"><div class="card-overlay-text">Winter Guard Play</div></div>
       </div>
 
+      <div class="big-proj-card" onclick="showProject('revolutionists')" data-cat="theatre storytelling" style="display:none;">
+        <div class="card-empty"><small>Theatre: The Revolutionists Play<br><em>Add your photo</em></small></div>
+        <div class="card-overlay"><div class="card-overlay-text">Theatre: The Revolutionists Play</div></div>
+      </div>
+      <div class="big-proj-card" onclick="showProject('dancenation')" data-cat="theatre storytelling" style="display:none;">
+        <div class="card-empty"><small>Theatre: Dance Nation Play<br><em>Add your photo</em></small></div>
+        <div class="card-overlay"><div class="card-overlay-text">Theatre: Dance Nation Play</div></div>
+      </div>
+      <div class="big-proj-card" onclick="showProject('sisyphus')" data-cat="theatre storytelling" style="display:none;">
+        <div class="card-empty"><small>Theatre: One Must Imagine Sisyphus Play<br><em>Add your photo</em></small></div>
+        <div class="card-overlay"><div class="card-overlay-text">Theatre: One Must Imagine Sisyphus Play</div></div>
+      </div>
     </div><!-- /big-proj-grid -->
 
-    <p id="more-projects" style="text-align:center;margin:3.5rem auto 0;font-size:0.95rem;font-weight:700;color:var(--gray);letter-spacing:0.08em;">More Projects to Come!</p>
+    <p id="more-projects" style="text-align:center;margin:3.5rem auto 0;font-size:0.95rem;font-weight: 600;color:var(--gray);letter-spacing:0.08em;">More Projects to Come!</p>
   </div>
   <footer>
-    <h2>Let's Connect! 👋</h2>
+    <h2>Let's Connect! </h2>
     <div class="footer-links"><a href="your-resume.pdf" target="_blank" class="footer-btn">Resume</a><a href="mailto:gabrielanorwood2026@u.northwestern.edu" class="footer-btn">gabrielanorwood2026@u.northwestern.edu</a><a href="https://www.linkedin.com/in/your-profile" target="_blank" class="footer-btn">LinkedIn</a></div>
   </footer>
 </div><!-- /all-projects-page -->
@@ -1142,7 +1221,7 @@
           <img src="IMG_6174.jpg" alt="Gabriela Norwood">
           
           <div class="photo-placeholder">
-            📸<br><small>Your main portrait<br>Replace with<br>&lt;img src="portrait.jpg"&gt;</small>
+            <br><small>Your main portrait<br>Replace with<br>&lt;img src="portrait.jpg"&gt;</small>
           </div>
           <!-- Bio text overlay is outside this element, see #bio-fullscreen below -->
         </div>
@@ -1151,56 +1230,56 @@
         <!-- 12 o'clock — top center -->
         <div class="orbit-photo op-0">
           <img src="Pageants.jpg" alt="Pageant Competition">
-          <div class="photo-placeholder" style="background:#c8d8c0;">📸<br><small>Photo 1</small></div>
+          <div class="photo-placeholder" style="background:#c8d8c0;"><br><small>Photo 1</small></div>
           <div class="orbit-photo-overlay"><p>Pre-interview competition photo at the Miss NorthernSuburbs Illinois America Pageant. Pageantry introduced me to service and taught me how to articulate myself in interviews, give public speeches with confidence, and have empowered me to accomplish any ambitious goal I set for myself.</p></div>
         </div>
 
         <!-- 1:30 — top right -->
         <div class="orbit-photo op-1">
           <img src="Black Cookout.jpg" alt="Smiling at the Intercollegiate Black Cookout at UChicago!">
-          <div class="photo-placeholder" style="background:#e8cfc0;">📸<br><small>Photo 2</small></div>
+          <div class="photo-placeholder" style="background:#e8cfc0;"><br><small>Photo 2</small></div>
           <div class="orbit-photo-overlay"><p>Smiling at the intercollegiate black cookout with my friends at UChicago in 2025!💚</p></div>
         </div>
 
         <!-- 3 o'clock — right -->
         <div class="orbit-photo op-2">
           <img src="Volunteering.jpg" alt="Greater ChicagoFoodDepositoryVolunteering">
-          <div class="photo-placeholder" style="background:#a8c9a0;">📸<br><small>Photo 3</small></div>
+          <div class="photo-placeholder" style="background:#a8c9a0;"><br><small>Photo 3</small></div>
           <div class="orbit-photo-overlay"><p>Volunteering at the Greater Chicago Food Depository — giving back to the city that shapes and supports me! 🍽️</p></div>
         </div>
 
         <!-- 4:30 — bottom right -->
         <div class="orbit-photo op-3">
           <img src="Poland.jpg" alt="Poznan, Poland"> 
-          <div class="photo-placeholder" style="background:#b8c8d4;">📸<br><small>Photo 4</small></div>
+          <div class="photo-placeholder" style="background:#b8c8d4;"><br><small>Photo 4</small></div>
           <div class="orbit-photo-overlay"><p> Travel photo from my time in Poznan, Poland! I love to travel, and my international experiences have made me more open-minded, empathetic, and understanding of different life experiences.✈️</p></div>
         </div>
 
         <!-- 6 o'clock — bottom center -->
         <div class="orbit-photo op-4">
           <img src="Laser Cutting with Wagner Historical Farm Prototype.png" alt="Laser Cutting">
-          <div class="photo-placeholder" style="background:#d4c8b8;">📸<br><small>Photo 5</small></div>
+          <div class="photo-placeholder" style="background:#d4c8b8;"><br><small>Photo 5</small></div>
           <div class="orbit-photo-overlay"><p> Laser Cutting one of the Wagner Historical Farm prototypes for user testing with kids! 🛠️</p></div>
         </div>
 
         <!-- 7:30 — bottom left -->
         <div class="orbit-photo op-5">
           <img src="Theatre.jpg" alt="Theatre">
-          <div class="photo-placeholder" style="background:#c8c0d4;">📸<br><small>Photo 6</small></div>
+          <div class="photo-placeholder" style="background:#c8c0d4;"><br><small>Photo 6</small></div>
           <div class="orbit-photo-overlay"><p>On stage in my first Northwestern Wirtz Theatre production — Theatre taught me how to connect to stories and experiences that aren't my own and engage hundreds of people using storytelling. Because of theatre, I'm able to design with empathy. 🎭</p></div>
         </div>
 
         <!-- 9 o'clock — left -->
         <div class="orbit-photo op-6">
           <img src="Gabriela Norwood_Candid 3.jpg" alt="Edinburgh, Scotland">
-          <div class="photo-placeholder" style="background:#d0c8bc;">📸<br><small>Photo 7</small></div>
+          <div class="photo-placeholder" style="background:#d0c8bc;"><br><small>Photo 7</small></div>
           <div class="orbit-photo-overlay"><p>My first collegiate study abroad experience in Edinburgh, Scotland. Studying abroad taught me resilience, cultural humility, and adaptability! 🌆</p></div>
         </div>
 
         <!-- 10:30 — top left -->
         <div class="orbit-photo op-7">
           <img src="School spirit.jpg" alt="School Spirit!">
-          <div class="photo-placeholder" style="background:#c4d8c8;">📸<br><small>Photo 8</small></div>
+          <div class="photo-placeholder" style="background:#c4d8c8;"><br><small>Photo 8</small></div>
           <div class="orbit-photo-overlay"><p>I love sports and cheering on my team (whatever team that may be)! I even did color guard my freshman year! One of my favorite teams to cheer for is Northwestern! Go Cats! </p></div>
         </div>
 
@@ -1216,7 +1295,7 @@
   </div>
 
   <footer>
-    <h2>Let's Connect! 👋</h2>
+    <h2>Let's Connect! </h2>
     <div class="footer-links"><a href="your-resume.pdf" target="_blank" class="footer-btn">Resume</a><a href="mailto:gabrielanorwood2026@u.northwestern.edu" class="footer-btn">gabrielanorwood2026@u.northwestern.edu</a><a href="https://www.linkedin.com/in/your-profile" target="_blank" class="footer-btn">LinkedIn</a></div>
   </footer>
 
@@ -1461,7 +1540,7 @@
 
   </div><!-- /project-body -->
   <footer>
-    <h2>Let's Connect! 👋</h2>
+    <h2>Let's Connect! </h2>
     <div class="footer-links"><a href="your-resume.pdf" target="_blank" class="footer-btn">Resume</a><a href="mailto:gabrielanorwood2026@u.northwestern.edu" class="footer-btn">gabrielanorwood2026@u.northwestern.edu</a><a href="https://www.linkedin.com/in/your-profile" target="_blank" class="footer-btn">LinkedIn</a></div>
   </footer>
 </div><!-- /project-cvs -->
@@ -1620,7 +1699,7 @@
 
   </div><!-- /project-body -->
   <footer>
-    <h2>Let's Connect! 👋</h2>
+    <h2>Let's Connect! </h2>
     <div class="footer-links"><a href="your-resume.pdf" target="_blank" class="footer-btn">Resume</a><a href="mailto:gabrielanorwood2026@u.northwestern.edu" class="footer-btn">gabrielanorwood2026@u.northwestern.edu</a><a href="https://www.linkedin.com/in/your-profile" target="_blank" class="footer-btn">LinkedIn</a></div>
   </footer>
 </div>
@@ -1652,7 +1731,7 @@
         </div>
       </div>
       <div class="cvs-hero-img">
-        <div class="cvs-hero-placeholder"><img src="Two Snapping Turtles.png"></div>
+        <div class="cvs-hero-placeholder">Add hero image<br><small>&lt;img src="turtles-hero.jpg"&gt;</small></div>
       </div>
     </div>
   </div>
@@ -1782,7 +1861,7 @@
 
   </div><!-- /project-body -->
   <footer>
-    <h2>Let's Connect! 👋</h2>
+    <h2>Let's Connect! </h2>
     <div class="footer-links"><a href="your-resume.pdf" target="_blank" class="footer-btn">Resume</a><a href="mailto:gabrielanorwood2026@u.northwestern.edu" class="footer-btn">gabrielanorwood2026@u.northwestern.edu</a><a href="https://www.linkedin.com/in/your-profile" target="_blank" class="footer-btn">LinkedIn</a></div>
   </footer>
 </div>
@@ -1804,7 +1883,7 @@
           <span>Northwestern University · ME240</span>
           <span>Introduction to Mechanical Design and Manufacturing</span>
         </div>
-        <h1>Egg Manipulator 🥚</h1>
+        <h1>Egg Manipulator</h1>
         <p class="lead">Designing, iterating, and 3D printing a robot arm end effector capable of picking up and moving a raw egg — tested live on a preprogrammed robot arm.</p>
         <div class="tag-list">
           <span class="tag">Mechanical Design</span><span class="tag">3D Printing</span>
@@ -1813,7 +1892,7 @@
         </div>
       </div>
       <div class="cvs-hero-img">
-        <div class="cvs-hero-placeholder">📸 Add hero image<br><small>&lt;img src="egg-hero.jpg"&gt;</small></div>
+        <div class="cvs-hero-placeholder">Add hero image<br><small>&lt;img src="egg-hero.jpg"&gt;</small></div>
       </div>
     </div>
   </div>
@@ -1858,8 +1937,8 @@
         <div class="cvs-step-front"><span class="step-pill">Step 1</span><h3>Design Approach</h3><p>Concept · Hand calculations · Initial geometry</p><span class="step-arrow">﹀</span></div>
         <div class="cvs-step-detail">
           <div class="img-grid cols-2" style="margin:0 0 1rem;">
-            <div class="img-placeholder" style="min-height:140px;">📸 Initial design sketch<br><small>&lt;img src="egg-sketch.jpg"&gt;</small></div>
-            <div class="img-placeholder" style="min-height:140px;">📸 Early CAD model<br><small>&lt;img src="egg-cad-early.jpg"&gt;</small></div>
+            <div class="img-placeholder" style="min-height:140px;">Initial design sketch<br><small>&lt;img src="egg-sketch.jpg"&gt;</small></div>
+            <div class="img-placeholder" style="min-height:140px;">Early CAD model<br><small>&lt;img src="egg-cad-early.jpg"&gt;</small></div>
           </div>
           <p class="step-blurb">The end effector was designed as two components — a top piece and a bottom piece — connected via pinned joints to allow the gripper to articulate around the egg. Simplified hand calculations were performed for both parts using the base design from the Lab 5/6 assignment as a starting point, focusing primarily on the length of each component rather than localized stress regions. These calculations gave us a conservative estimate of expected behavior going into FEA analysis.</p>
           <ul>
@@ -1875,8 +1954,8 @@
         <div class="cvs-step-front"><span class="step-pill">Step 2</span><h3>Iteration</h3><p>Labs 5, 6 &amp; 8 · Geometry refinement · Print testing</p><span class="step-arrow">﹀</span></div>
         <div class="cvs-step-detail">
           <div class="img-grid cols-2" style="margin:0 0 1rem;">
-            <div class="img-placeholder" style="min-height:140px;">📸 Lab 5/6 iteration<br><small>&lt;img src="egg-iter1.jpg"&gt;</small></div>
-            <div class="img-placeholder" style="min-height:140px;">📸 Lab 8 iteration<br><small>&lt;img src="egg-iter2.jpg"&gt;</small></div>
+            <div class="img-placeholder" style="min-height:140px;">Lab 5/6 iteration<br><small>&lt;img src="egg-iter1.jpg"&gt;</small></div>
+            <div class="img-placeholder" style="min-height:140px;">Lab 8 iteration<br><small>&lt;img src="egg-iter2.jpg"&gt;</small></div>
           </div>
           <p class="step-blurb">Add your blurb here — describe the specific changes made between Lab 5, Lab 6, and Lab 8 iterations, and what drove each design decision.</p>
         </div>
@@ -1886,8 +1965,8 @@
         <div class="cvs-step-front"><span class="step-pill">Step 3</span><h3>FEA Analysis</h3><p>Fixed vs. pinned constraints · Stress concentrations · Displacement</p><span class="step-arrow">﹀</span></div>
         <div class="cvs-step-detail">
           <div class="img-grid cols-2" style="margin:0 0 1rem;">
-            <div class="img-placeholder" style="min-height:140px;">📸 FEA simulation — bottom piece<br><small>&lt;img src="fea-bottom.jpg"&gt;</small></div>
-            <div class="img-placeholder" style="min-height:140px;">📸 FEA simulation — top piece<br><small>&lt;img src="fea-top.jpg"&gt;</small></div>
+            <div class="img-placeholder" style="min-height:140px;">FEA simulation — bottom piece<br><small>&lt;img src="fea-bottom.jpg"&gt;</small></div>
+            <div class="img-placeholder" style="min-height:140px;">FEA simulation — top piece<br><small>&lt;img src="fea-top.jpg"&gt;</small></div>
           </div>
           <p class="step-blurb">FEA simulations were run on both components using fixed and pinned constraint setups. The FEA consistently calculated higher stresses than our hand calculations — expected, since FEA uses the full stress tensor across discrete elements and can overestimate in areas of complex geometry. A notable stress concentration appeared at the base of the top hole in the top component, caused by the pin constraint preventing full rotation and generating localized stress as the part tried to rotate. Fixed constraints produced larger reaction forces than pinned constraints; pinned constraints allowed more freedom of movement, reducing the force required to displace the component 1mm. The egg grabber spring also applies a counteracting axial force not captured in the FEA setup — in reality this would significantly reduce displacement from the egg load.</p>
           <ul>
@@ -1903,8 +1982,8 @@
         <div class="cvs-step-front"><span class="step-pill">Step 4</span><h3>Final Testing</h3><p>Robot arm assembly · Live egg test · Results</p><span class="step-arrow">﹀</span></div>
         <div class="cvs-step-detail">
           <div class="img-grid cols-2" style="margin:0 0 1rem;">
-            <div class="img-placeholder" style="min-height:140px;">📸 End effector mounted to robot arm<br><small>&lt;img src="egg-mounted.jpg"&gt;</small></div>
-            <div class="img-placeholder" style="min-height:140px;">📸 Live egg test<br><small>&lt;img src="egg-test.jpg"&gt;</small></div>
+            <div class="img-placeholder" style="min-height:140px;">End effector mounted to robot arm<br><small>&lt;img src="egg-mounted.jpg"&gt;</small></div>
+            <div class="img-placeholder" style="min-height:140px;">Live egg test<br><small>&lt;img src="egg-test.jpg"&gt;</small></div>
           </div>
           <p class="step-blurb">Add your blurb here — describe the final test day experience. Did your end effector successfully move the egg? What happened, and what did you take away from the live test?</p>
         </div>
@@ -1916,16 +1995,16 @@
     <p style="font-size:0.88rem;color:var(--gray);margin-bottom:1.5rem;margin-top:-0.5rem;">The End Effector</p>
     <div class="final-prototypes">
       <div class="proto-photos">
-        <div class="img-placeholder" style="min-height:180px;">📸 Final end effector — assembled<br><small>&lt;img src="effector-final.jpg"&gt;</small></div>
-        <div class="img-placeholder" style="min-height:180px;">📸 Top &amp; bottom components<br><small>&lt;img src="effector-parts.jpg"&gt;</small></div>
-        <div class="img-placeholder" style="min-height:180px;">📸 Mounted on robot arm<br><small>&lt;img src="effector-mounted.jpg"&gt;</small></div>
+        <div class="img-placeholder" style="min-height:180px;">Final end effector — assembled<br><small>&lt;img src="effector-final.jpg"&gt;</small></div>
+        <div class="img-placeholder" style="min-height:180px;">Top &amp; bottom components<br><small>&lt;img src="effector-parts.jpg"&gt;</small></div>
+        <div class="img-placeholder" style="min-height:180px;">Mounted on robot arm<br><small>&lt;img src="effector-mounted.jpg"&gt;</small></div>
       </div>
       <p class="proto-blurb">The final end effector is a 3D-printed two-piece assembly that mounts to the robot arm via a dovetail connector. The top and bottom pieces articulate at pinned joints to grip the egg. Key design decisions — including joint placement, wall geometry, and the use of a spring-loaded egg grabber — were validated through multiple rounds of FEA analysis and physical iteration across 10 labs. If redesigned for mass production, changes would include material substitution away from PA12 (SLS nylon) to reduce environmental impact, redesigned ejection features, and tighter interference fit tolerances for more consistent assembly.</p>
     </div>
 
   </div><!-- /project-body -->
   <footer>
-    <h2>Let's Connect! 👋</h2>
+    <h2>Let's Connect! </h2>
     <div class="footer-links"><a href="your-resume.pdf" target="_blank" class="footer-btn">Resume</a><a href="mailto:gabrielanorwood2026@u.northwestern.edu" class="footer-btn">gabrielanorwood2026@u.northwestern.edu</a><a href="https://www.linkedin.com/in/your-profile" target="_blank" class="footer-btn">LinkedIn</a></div>
   </footer>
 </div>
@@ -1947,12 +2026,12 @@
           <span>Northwestern University</span>
           <span>Timeline: 2023</span>
         </div>
-        <h1>Wagner Historical Farm House 🏡</h1>
+        <h1>Wagner Historical Farm House</h1>
         <p class="lead">Restoration and redesign project preserving the character of a historical farm house while meeting modern accessibility standards.</p>
         <div class="tag-list"><span class="tag">Design</span><span class="tag">History</span><span class="tag">Restoration</span><span class="tag">Storytelling</span></div>
       </div>
       <div class="cvs-hero-img">
-        <div class="cvs-hero-placeholder">📸 Add hero image<br><small>&lt;img src="wagner-hero.jpg"&gt;</small></div>
+        <div class="cvs-hero-placeholder">Add hero image<br><small>&lt;img src="wagner-hero.jpg"&gt;</small></div>
       </div>
     </div>
   </div>
@@ -1970,28 +2049,28 @@
       <div class="cvs-step-card" onclick="toggleStep(this)">
         <div class="cvs-step-front"><span class="step-pill">Step 1</span><h3>Discover</h3><p>Historical research · Site visits · Context</p><span class="step-arrow">﹀</span></div>
         <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">📸 Add image</div><div class="img-placeholder" style="min-height:140px;">📸 Add image</div></div>
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">Add image</div><div class="img-placeholder" style="min-height:140px;">Add image</div></div>
           <p class="step-blurb">Add your blurb here.</p>
         </div>
       </div>
       <div class="cvs-step-card" onclick="toggleStep(this)">
         <div class="cvs-step-front"><span class="step-pill">Step 2</span><h3>Define</h3><p>Constraints · Accessibility · Preservation goals</p><span class="step-arrow">﹀</span></div>
         <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">📸 Add image</div><div class="img-placeholder" style="min-height:140px;">📸 Add image</div></div>
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">Add image</div><div class="img-placeholder" style="min-height:140px;">Add image</div></div>
           <p class="step-blurb">Add your blurb here.</p>
         </div>
       </div>
       <div class="cvs-step-card" onclick="toggleStep(this)">
         <div class="cvs-step-front"><span class="step-pill">Step 3</span><h3>Ideate</h3><p>Design concepts · Material selection · Drawings</p><span class="step-arrow">﹀</span></div>
         <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">📸 Add image</div><div class="img-placeholder" style="min-height:140px;">📸 Add image</div></div>
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">Add image</div><div class="img-placeholder" style="min-height:140px;">Add image</div></div>
           <p class="step-blurb">Add your blurb here.</p>
         </div>
       </div>
       <div class="cvs-step-card" onclick="toggleStep(this)">
         <div class="cvs-step-front"><span class="step-pill">Step 4</span><h3>Present</h3><p>Community panel · Feedback · Final proposal</p><span class="step-arrow">﹀</span></div>
         <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">📸 Add image</div><div class="img-placeholder" style="min-height:140px;">📸 Add image</div></div>
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">Add image</div><div class="img-placeholder" style="min-height:140px;">Add image</div></div>
           <p class="step-blurb">Add your blurb here.</p>
         </div>
       </div>
@@ -1999,9 +2078,9 @@
     <h2>Final Prototypes</h2>
     <div class="final-prototypes">
       <div class="proto-photos">
-        <div class="img-placeholder" style="min-height:160px;">📸 Final drawing 1</div>
-        <div class="img-placeholder" style="min-height:160px;">📸 Final drawing 2</div>
-        <div class="img-placeholder" style="min-height:160px;">📸 Final drawing 3</div>
+        <div class="img-placeholder" style="min-height:160px;">Final drawing 1</div>
+        <div class="img-placeholder" style="min-height:160px;">Final drawing 2</div>
+        <div class="img-placeholder" style="min-height:160px;">Final drawing 3</div>
       </div>
       <p class="proto-blurb">Add your blurb here — describe the final proposal and community response.</p>
     </div>
@@ -2013,7 +2092,7 @@
     </div>
   </div>
   <footer>
-    <h2>Let's Connect! 👋</h2>
+    <h2>Let's Connect! </h2>
     <div class="footer-links"><a href="your-resume.pdf" target="_blank" class="footer-btn">Resume</a><a href="mailto:gabrielanorwood2026@u.northwestern.edu" class="footer-btn">gabrielanorwood2026@u.northwestern.edu</a><a href="https://www.linkedin.com/in/your-profile" target="_blank" class="footer-btn">LinkedIn</a></div>
   </footer>
 </div>
@@ -2035,12 +2114,12 @@
           <span>Focal Point</span>
           <span>Timeline: Summer 2025</span>
         </div>
-        <h1>Focal Point Internship 💡</h1>
+        <h1>Focal Point Internship</h1>
         <p class="lead">Designing architectural LED luminaires for commercial spaces — from CAD modeling to cross-functional design reviews.</p>
         <div class="tag-list"><span class="tag">Industry</span><span class="tag">Lighting Design</span><span class="tag">Collaboration</span><span class="tag">CAD</span></div>
       </div>
       <div class="cvs-hero-img">
-        <div class="cvs-hero-placeholder">📸 Add hero image<br><small>&lt;img src="focal-hero.jpg"&gt;</small></div>
+        <div class="cvs-hero-placeholder">Add hero image<br><small>&lt;img src="focal-hero.jpg"&gt;</small></div>
       </div>
     </div>
   </div>
@@ -2058,28 +2137,28 @@
       <div class="cvs-step-card" onclick="toggleStep(this)">
         <div class="cvs-step-front"><span class="step-pill">Step 1</span><h3>Onboard</h3><p>Company research · Team · Product lines</p><span class="step-arrow">﹀</span></div>
         <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">📸 Add image</div><div class="img-placeholder" style="min-height:140px;">📸 Add image</div></div>
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">Add image</div><div class="img-placeholder" style="min-height:140px;">Add image</div></div>
           <p class="step-blurb">Add your blurb here.</p>
         </div>
       </div>
       <div class="cvs-step-card" onclick="toggleStep(this)">
         <div class="cvs-step-front"><span class="step-pill">Step 2</span><h3>Research</h3><p>Standards · Photometrics · Benchmarking</p><span class="step-arrow">﹀</span></div>
         <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">📸 Add image</div><div class="img-placeholder" style="min-height:140px;">📸 Add image</div></div>
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">Add image</div><div class="img-placeholder" style="min-height:140px;">Add image</div></div>
           <p class="step-blurb">Add your blurb here.</p>
         </div>
       </div>
       <div class="cvs-step-card" onclick="toggleStep(this)">
         <div class="cvs-step-front"><span class="step-pill">Step 3</span><h3>Design</h3><p>CAD modeling · Fixture components · Iteration</p><span class="step-arrow">﹀</span></div>
         <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">📸 Add image</div><div class="img-placeholder" style="min-height:140px;">📸 Add image</div></div>
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">Add image</div><div class="img-placeholder" style="min-height:140px;">Add image</div></div>
           <p class="step-blurb">Add your blurb here.</p>
         </div>
       </div>
       <div class="cvs-step-card" onclick="toggleStep(this)">
         <div class="cvs-step-front"><span class="step-pill">Step 4</span><h3>Review &amp; Deliver</h3><p>Design reviews · Documentation · Takeaways</p><span class="step-arrow">﹀</span></div>
         <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">📸 Add image</div><div class="img-placeholder" style="min-height:140px;">📸 Add image</div></div>
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">Add image</div><div class="img-placeholder" style="min-height:140px;">Add image</div></div>
           <p class="step-blurb">Add your blurb here.</p>
         </div>
       </div>
@@ -2087,15 +2166,15 @@
     <h2>Final Prototypes</h2>
     <div class="final-prototypes">
       <div class="proto-photos">
-        <div class="img-placeholder" style="min-height:160px;">📸 Final design 1</div>
-        <div class="img-placeholder" style="min-height:160px;">📸 Final design 2</div>
-        <div class="img-placeholder" style="min-height:160px;">📸 Final design 3</div>
+        <div class="img-placeholder" style="min-height:160px;">Final design 1</div>
+        <div class="img-placeholder" style="min-height:160px;">Final design 2</div>
+        <div class="img-placeholder" style="min-height:160px;">Final design 3</div>
       </div>
       <p class="proto-blurb">Add your blurb here — describe the final deliverables and key takeaways from the internship.</p>
     </div>
   </div>
   <footer>
-    <h2>Let's Connect! 👋</h2>
+    <h2>Let's Connect! </h2>
     <div class="footer-links"><a href="your-resume.pdf" target="_blank" class="footer-btn">Resume</a><a href="mailto:gabrielanorwood2026@u.northwestern.edu" class="footer-btn">gabrielanorwood2026@u.northwestern.edu</a><a href="https://www.linkedin.com/in/your-profile" target="_blank" class="footer-btn">LinkedIn</a></div>
   </footer>
 </div>
@@ -2125,7 +2204,7 @@
         </div>
       </div>
       <div class="cvs-hero-img">
-        <div class="cvs-hero-placeholder">📸 Add hero image<br><small>&lt;img src="theatre1-hero.jpg"&gt;</small></div>
+        <div class="cvs-hero-placeholder">Add hero image<br><small>&lt;img src="theatre1-hero.jpg"&gt;</small></div>
       </div>
     </div>
   </div>
@@ -2143,28 +2222,28 @@
       <div class="cvs-step-card" onclick="toggleStep(this)">
         <div class="cvs-step-front"><span class="step-pill">Step 1</span><h3>Concept</h3><p>Script analysis · Character development · Research</p><span class="step-arrow">﹀</span></div>
         <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">📸 Add image</div><div class="img-placeholder" style="min-height:140px;">📸 Add image</div></div>
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">Add image</div><div class="img-placeholder" style="min-height:140px;">Add image</div></div>
           <p class="step-blurb">Add your blurb here.</p>
         </div>
       </div>
       <div class="cvs-step-card" onclick="toggleStep(this)">
         <div class="cvs-step-front"><span class="step-pill">Step 2</span><h3>Rehearsal</h3><p>Blocking · Character work · Collaboration</p><span class="step-arrow">﹀</span></div>
         <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">📸 Add image</div><div class="img-placeholder" style="min-height:140px;">📸 Add image</div></div>
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">Add image</div><div class="img-placeholder" style="min-height:140px;">Add image</div></div>
           <p class="step-blurb">Add your blurb here.</p>
         </div>
       </div>
       <div class="cvs-step-card" onclick="toggleStep(this)">
         <div class="cvs-step-front"><span class="step-pill">Step 3</span><h3>Production</h3><p>Tech week · Costumes · Set &amp; lighting</p><span class="step-arrow">﹀</span></div>
         <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">📸 Add image</div><div class="img-placeholder" style="min-height:140px;">📸 Add image</div></div>
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">Add image</div><div class="img-placeholder" style="min-height:140px;">Add image</div></div>
           <p class="step-blurb">Add your blurb here.</p>
         </div>
       </div>
       <div class="cvs-step-card" onclick="toggleStep(this)">
         <div class="cvs-step-front"><span class="step-pill">Step 4</span><h3>Performance</h3><p>Opening night · Run · Reflection</p><span class="step-arrow">﹀</span></div>
         <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">📸 Add image</div><div class="img-placeholder" style="min-height:140px;">📸 Add image</div></div>
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">Add image</div><div class="img-placeholder" style="min-height:140px;">Add image</div></div>
           <p class="step-blurb">Add your blurb here.</p>
         </div>
       </div>
@@ -2172,15 +2251,15 @@
     <h2>Performance</h2>
     <div class="final-prototypes">
       <div class="proto-photos">
-        <div class="img-placeholder" style="min-height:180px;">📸 Performance photo 1</div>
-        <div class="img-placeholder" style="min-height:180px;">📸 Performance photo 2</div>
-        <div class="img-placeholder" style="min-height:180px;">📸 Performance photo 3</div>
+        <div class="img-placeholder" style="min-height:180px;">Performance photo 1</div>
+        <div class="img-placeholder" style="min-height:180px;">Performance photo 2</div>
+        <div class="img-placeholder" style="min-height:180px;">Performance photo 3</div>
       </div>
       <p class="proto-blurb">Add your blurb here — reflect on the performance, what you learned, and how this production connects to your design work and storytelling practice.</p>
     </div>
   </div>
   <footer>
-    <h2>Let's Connect! 👋</h2>
+    <h2>Let's Connect! </h2>
     <div class="footer-links"><a href="your-resume.pdf" target="_blank" class="footer-btn">Resume</a><a href="mailto:gabrielanorwood2026@u.northwestern.edu" class="footer-btn">gabrielanorwood2026@u.northwestern.edu</a><a href="https://www.linkedin.com/in/your-profile" target="_blank" class="footer-btn">LinkedIn</a></div>
   </footer>
 </div>
@@ -2209,13 +2288,13 @@
         </div>
       </div>
       <div class="cvs-hero-img">
-        <div class="cvs-hero-placeholder">📸 MORE INFO COMING SOON!<br><small>&lt;img src="theatre2-hero.jpg"&gt;</small></div>
+        <div class="cvs-hero-placeholder">MORE INFO COMING SOON!<br><small>&lt;img src="theatre2-hero.jpg"&gt;</small></div>
       </div>
     </div>
   </div>
   <div class="project-body">
     <div class="cvs-problem">
-      <div class="cvs-problem-icon">🎬</div>
+      <div class="cvs-problem-icon"></div>
       <div>
         <p class="cvs-problem-label">The Production</p>
         <p class="cvs-problem-text">MORE INFO COMING SOON!</p>
@@ -2227,7 +2306,7 @@
       <div class="cvs-step-card" onclick="toggleStep(this)">
         <div class="cvs-step-front"><span class="step-pill">Step 1</span><h3>Concept</h3><p>Script analysis · Character development · Research</p><span class="step-arrow">﹀</span></div>
         <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">📸 MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
           <p class="step-blurb">MORE INFO COMING SOON!</p>
         </div>
       </div>
@@ -2241,14 +2320,14 @@
       <div class="cvs-step-card" onclick="toggleStep(this)">
         <div class="cvs-step-front"><span class="step-pill">Step 3</span><h3>Production</h3><p>Tech week · Costumes · Set &amp; lighting</p><span class="step-arrow">﹀</span></div>
         <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">📸 MORE INFO COMING SOON!</div></div>
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
           <p class="step-blurb">MORE INFO COMING SOON!</p>
         </div>
       </div>
       <div class="cvs-step-card" onclick="toggleStep(this)">
         <div class="cvs-step-front"><span class="step-pill">Step 4</span><h3>Performance</h3><p>Opening night · Run · Reflection</p><span class="step-arrow">﹀</span></div>
         <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">📸 MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
           <p class="step-blurb">MORE INFO COMING SOON!</p>
         </div>
       </div>
@@ -2256,18 +2335,355 @@
     <h2>Performance</h2>
     <div class="final-prototypes">
       <div class="proto-photos">
-        <div class="img-placeholder" style="min-height:180px;">📸 Photos coming soon!</div>
-        <div class="img-placeholder" style="min-height:180px;">📸 Photos coming soon!</div>
-        <div class="img-placeholder" style="min-height:180px;">📸 Photos coming soon!</div>
+        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
+        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
+        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
       </div>
       <p class="proto-blurb">More info coming soon! </p>
     </div>
   </div>
   <footer>
-    <h2>Let's Connect! 👋</h2>
+    <h2>Let's Connect! </h2>
     <div class="footer-links"><a href="your-resume.pdf" target="_blank" class="footer-btn">Resume</a><a href="mailto:gabrielanorwood2026@u.northwestern.edu" class="footer-btn">gabrielanorwood2026@u.northwestern.edu</a><a href="https://www.linkedin.com/in/your-profile" target="_blank" class="footer-btn">LinkedIn</a></div>
   </footer>
 </div>
+
+
+<!-- THEATRE: THE REVOLUTIONISTS PLAY -->
+<div id="project-revolutionists" class="page project-detail-page">
+  <nav>
+    <a href="#" class="nav-logo" onclick="showPage('home-page');return false;">Gabriela Norwood</a>
+    <div class="nav-links"><a href="#" onclick="showAllProjects();return false;">Projects</a><a href="#" onclick="showPage('about-page');return false;">About Me</a>
+      <a href="#" onclick="scrollToFooter();return false;">Connect</a></div>
+  </nav>
+  <div class="cvs-hero">
+    <div class="cvs-hero-inner">
+      <div>
+        <button class="back-btn" onclick="showAllProjects()">←</button>
+        <div class="cvs-meta">
+          <span>Northwestern University · Theatre</span>
+          <span>2023</span>
+        </div>
+        <h1>Theatre: The Revolutionists Play</h1>
+        <p class="lead">Add your project tagline here — a one or two sentence description of the production and your role in it.</p>
+        <div class="tag-list">
+          <span class="tag">Theatre</span><span class="tag">Storytelling</span><span class="tag">Performance</span>
+        </div>
+      </div>
+      <div class="cvs-hero-img">
+        <div class="cvs-hero-placeholder">MORE INFO COMING SOON!<br><small>&lt;img src="revolutionists-hero.jpg"&gt;</small></div>
+      </div>
+    </div>
+  </div>
+  <div class="project-body">
+    <div class="cvs-problem">
+      <div class="cvs-problem-icon"></div>
+      <div>
+        <p class="cvs-problem-label">The Production</p>
+        <p class="cvs-problem-text">MORE INFO COMING SOON!</p>
+      </div>
+    </div>
+    <h2>The Process</h2>
+    <p style="font-size:0.88rem;color:var(--gray);margin-bottom:1.5rem;margin-top:-0.5rem;">Click each step to learn more ↓</p>
+    <div class="cvs-steps">
+      <div class="cvs-step-card" onclick="toggleStep(this)">
+        <div class="cvs-step-front"><span class="step-pill">Step 1</span><h3>Concept</h3><p>Script analysis · Character development · Research</p><span class="step-arrow">﹀</span></div>
+        <div class="cvs-step-detail">
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
+          <p class="step-blurb">MORE INFO COMING SOON!</p>
+        </div>
+      </div>
+      <div class="cvs-step-card" onclick="toggleStep(this)">
+        <div class="cvs-step-front"><span class="step-pill">Step 2</span><h3>Rehearsal</h3><p>Blocking · Character work · Collaboration</p><span class="step-arrow">﹀</span></div>
+        <div class="cvs-step-detail">
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
+          <p class="step-blurb">MORE INFO COMING SOON!</p>
+        </div>
+      </div>
+      <div class="cvs-step-card" onclick="toggleStep(this)">
+        <div class="cvs-step-front"><span class="step-pill">Step 3</span><h3>Production</h3><p>Tech week · Costumes · Set &amp; lighting</p><span class="step-arrow">﹀</span></div>
+        <div class="cvs-step-detail">
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
+          <p class="step-blurb">MORE INFO COMING SOON!</p>
+        </div>
+      </div>
+      <div class="cvs-step-card" onclick="toggleStep(this)">
+        <div class="cvs-step-front"><span class="step-pill">Step 4</span><h3>Performance</h3><p>Opening night · Run · Reflection</p><span class="step-arrow">﹀</span></div>
+        <div class="cvs-step-detail">
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
+          <p class="step-blurb">MORE INFO COMING SOON!</p>
+        </div>
+      </div>
+    </div>
+    <h2>Performance</h2>
+    <div class="final-prototypes">
+      <div class="proto-photos">
+        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
+        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
+        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
+      </div>
+      <p class="proto-blurb">More info coming soon! </p>
+    </div>
+  </div>
+  <footer>
+    <h2>Let's Connect! </h2>
+    <div class="footer-links"><a href="your-resume.pdf" target="_blank" class="footer-btn">Resume</a><a href="mailto:gabrielanorwood2026@u.northwestern.edu" class="footer-btn">gabrielanorwood2026@u.northwestern.edu</a><a href="https://www.linkedin.com/in/your-profile" target="_blank" class="footer-btn">LinkedIn</a></div>
+  </footer>
+</div>
+
+
+
+<!-- THEATRE: DANCE NATION PLAY -->
+<div id="project-dancenation" class="page project-detail-page">
+  <nav>
+    <a href="#" class="nav-logo" onclick="showPage('home-page');return false;">Gabriela Norwood</a>
+    <div class="nav-links"><a href="#" onclick="showAllProjects();return false;">Projects</a><a href="#" onclick="showPage('about-page');return false;">About Me</a>
+      <a href="#" onclick="scrollToFooter();return false;">Connect</a></div>
+  </nav>
+  <div class="cvs-hero">
+    <div class="cvs-hero-inner">
+      <div>
+        <button class="back-btn" onclick="showAllProjects()">←</button>
+        <div class="cvs-meta">
+          <span>Northwestern University · Theatre</span>
+          <span>2026</span>
+        </div>
+        <h1>Theatre: Dance Nation Play</h1>
+        <p class="lead">Add your project tagline here — a one or two sentence description of the production and your role in it.</p>
+        <div class="tag-list">
+          <span class="tag">Theatre</span><span class="tag">Storytelling</span><span class="tag">Performance</span>
+        </div>
+      </div>
+      <div class="cvs-hero-img">
+        <div class="cvs-hero-placeholder">MORE INFO COMING SOON!<br><small>&lt;img src="dancenation-hero.jpg"&gt;</small></div>
+      </div>
+    </div>
+  </div>
+  <div class="project-body">
+    <div class="cvs-problem">
+      <div class="cvs-problem-icon"></div>
+      <div>
+        <p class="cvs-problem-label">The Production</p>
+        <p class="cvs-problem-text">MORE INFO COMING SOON!</p>
+      </div>
+    </div>
+    <h2>The Process</h2>
+    <p style="font-size:0.88rem;color:var(--gray);margin-bottom:1.5rem;margin-top:-0.5rem;">Click each step to learn more ↓</p>
+    <div class="cvs-steps">
+      <div class="cvs-step-card" onclick="toggleStep(this)">
+        <div class="cvs-step-front"><span class="step-pill">Step 1</span><h3>Concept</h3><p>Script analysis · Character development · Research</p><span class="step-arrow">﹀</span></div>
+        <div class="cvs-step-detail">
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
+          <p class="step-blurb">MORE INFO COMING SOON!</p>
+        </div>
+      </div>
+      <div class="cvs-step-card" onclick="toggleStep(this)">
+        <div class="cvs-step-front"><span class="step-pill">Step 2</span><h3>Rehearsal</h3><p>Blocking · Character work · Collaboration</p><span class="step-arrow">﹀</span></div>
+        <div class="cvs-step-detail">
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
+          <p class="step-blurb">MORE INFO COMING SOON!</p>
+        </div>
+      </div>
+      <div class="cvs-step-card" onclick="toggleStep(this)">
+        <div class="cvs-step-front"><span class="step-pill">Step 3</span><h3>Production</h3><p>Tech week · Costumes · Set &amp; lighting</p><span class="step-arrow">﹀</span></div>
+        <div class="cvs-step-detail">
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
+          <p class="step-blurb">MORE INFO COMING SOON!</p>
+        </div>
+      </div>
+      <div class="cvs-step-card" onclick="toggleStep(this)">
+        <div class="cvs-step-front"><span class="step-pill">Step 4</span><h3>Performance</h3><p>Opening night · Run · Reflection</p><span class="step-arrow">﹀</span></div>
+        <div class="cvs-step-detail">
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
+          <p class="step-blurb">MORE INFO COMING SOON!</p>
+        </div>
+      </div>
+    </div>
+    <h2>Performance</h2>
+    <div class="final-prototypes">
+      <div class="proto-photos">
+        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
+        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
+        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
+      </div>
+      <p class="proto-blurb">More info coming soon! </p>
+    </div>
+  </div>
+  <footer>
+    <h2>Let's Connect! </h2>
+    <div class="footer-links"><a href="your-resume.pdf" target="_blank" class="footer-btn">Resume</a><a href="mailto:gabrielanorwood2026@u.northwestern.edu" class="footer-btn">gabrielanorwood2026@u.northwestern.edu</a><a href="https://www.linkedin.com/in/your-profile" target="_blank" class="footer-btn">LinkedIn</a></div>
+  </footer>
+</div>
+
+
+
+<!-- THEATRE: ONE MUST IMAGINE SISYPHUS PLAY -->
+<div id="project-sisyphus" class="page project-detail-page">
+  <nav>
+    <a href="#" class="nav-logo" onclick="showPage('home-page');return false;">Gabriela Norwood</a>
+    <div class="nav-links"><a href="#" onclick="showAllProjects();return false;">Projects</a><a href="#" onclick="showPage('about-page');return false;">About Me</a>
+      <a href="#" onclick="scrollToFooter();return false;">Connect</a></div>
+  </nav>
+  <div class="cvs-hero">
+    <div class="cvs-hero-inner">
+      <div>
+        <button class="back-btn" onclick="showAllProjects()">←</button>
+        <div class="cvs-meta">
+          <span>Northwestern University · Theatre</span>
+          <span>2026</span>
+        </div>
+        <h1>Theatre: One Must Imagine Sisyphus Play</h1>
+        <p class="lead">Add your project tagline here — a one or two sentence description of the production and your role in it.</p>
+        <div class="tag-list">
+          <span class="tag">Theatre</span><span class="tag">Storytelling</span><span class="tag">Performance</span>
+        </div>
+      </div>
+      <div class="cvs-hero-img">
+        <div class="cvs-hero-placeholder">MORE INFO COMING SOON!<br><small>&lt;img src="sisyphus-hero.jpg"&gt;</small></div>
+      </div>
+    </div>
+  </div>
+  <div class="project-body">
+    <div class="cvs-problem">
+      <div class="cvs-problem-icon"></div>
+      <div>
+        <p class="cvs-problem-label">The Production</p>
+        <p class="cvs-problem-text">MORE INFO COMING SOON!</p>
+      </div>
+    </div>
+    <h2>The Process</h2>
+    <p style="font-size:0.88rem;color:var(--gray);margin-bottom:1.5rem;margin-top:-0.5rem;">Click each step to learn more ↓</p>
+    <div class="cvs-steps">
+      <div class="cvs-step-card" onclick="toggleStep(this)">
+        <div class="cvs-step-front"><span class="step-pill">Step 1</span><h3>Concept</h3><p>Script analysis · Character development · Research</p><span class="step-arrow">﹀</span></div>
+        <div class="cvs-step-detail">
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
+          <p class="step-blurb">MORE INFO COMING SOON!</p>
+        </div>
+      </div>
+      <div class="cvs-step-card" onclick="toggleStep(this)">
+        <div class="cvs-step-front"><span class="step-pill">Step 2</span><h3>Rehearsal</h3><p>Blocking · Character work · Collaboration</p><span class="step-arrow">﹀</span></div>
+        <div class="cvs-step-detail">
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
+          <p class="step-blurb">MORE INFO COMING SOON!</p>
+        </div>
+      </div>
+      <div class="cvs-step-card" onclick="toggleStep(this)">
+        <div class="cvs-step-front"><span class="step-pill">Step 3</span><h3>Production</h3><p>Tech week · Costumes · Set &amp; lighting</p><span class="step-arrow">﹀</span></div>
+        <div class="cvs-step-detail">
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
+          <p class="step-blurb">MORE INFO COMING SOON!</p>
+        </div>
+      </div>
+      <div class="cvs-step-card" onclick="toggleStep(this)">
+        <div class="cvs-step-front"><span class="step-pill">Step 4</span><h3>Performance</h3><p>Opening night · Run · Reflection</p><span class="step-arrow">﹀</span></div>
+        <div class="cvs-step-detail">
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
+          <p class="step-blurb">MORE INFO COMING SOON!</p>
+        </div>
+      </div>
+    </div>
+    <h2>Performance</h2>
+    <div class="final-prototypes">
+      <div class="proto-photos">
+        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
+        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
+        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
+      </div>
+      <p class="proto-blurb">More info coming soon! </p>
+    </div>
+  </div>
+  <footer>
+    <h2>Let's Connect! </h2>
+    <div class="footer-links"><a href="your-resume.pdf" target="_blank" class="footer-btn">Resume</a><a href="mailto:gabrielanorwood2026@u.northwestern.edu" class="footer-btn">gabrielanorwood2026@u.northwestern.edu</a><a href="https://www.linkedin.com/in/your-profile" target="_blank" class="footer-btn">LinkedIn</a></div>
+  </footer>
+</div>
+
+
+
+
+<!-- TECHO ARGENTINA SUMMER INTERNSHIP -->
+<div id="project-techo" class="page project-detail-page">
+  <nav>
+    <a href="#" class="nav-logo" onclick="showPage('home-page');return false;">Gabriela Norwood</a>
+    <div class="nav-links"><a href="#" onclick="showAllProjects();return false;">Projects</a><a href="#" onclick="showPage('about-page');return false;">About Me</a>
+      <a href="#" onclick="scrollToFooter();return false;">Connect</a></div>
+  </nav>
+  <div class="cvs-hero">
+    <div class="cvs-hero-inner">
+      <div>
+        <button class="back-btn" onclick="showAllProjects()">←</button>
+        <div class="cvs-meta">
+          <span>TECHO Argentina</span>
+          <span>Summer Internship</span>
+        </div>
+        <h1>TECHO Argentina Summer Internship</h1>
+        <p class="lead">Add your project tagline here — a one or two sentence description of the internship and your role in it.</p>
+        <div class="tag-list">
+          <span class="tag">Internship</span><span class="tag">Argentina</span>
+        </div>
+      </div>
+      <div class="cvs-hero-img">
+        <div class="cvs-hero-placeholder">MORE INFO COMING SOON!<br><small>&lt;img src="techo-hero.jpg"&gt;</small></div>
+      </div>
+    </div>
+  </div>
+  <div class="project-body">
+    <div class="cvs-problem">
+      <div class="cvs-problem-icon"></div>
+      <div>
+        <p class="cvs-problem-label">The Internship</p>
+        <p class="cvs-problem-text">MORE INFO COMING SOON!</p>
+      </div>
+    </div>
+    <h2>The Process</h2>
+    <p style="font-size:0.88rem;color:var(--gray);margin-bottom:1.5rem;margin-top:-0.5rem;">Click each step to learn more ↓</p>
+    <div class="cvs-steps">
+      <div class="cvs-step-card" onclick="toggleStep(this)">
+        <div class="cvs-step-front"><span class="step-pill">Step 1</span><h3>Overview</h3><p>Organization · Context · Goals</p><span class="step-arrow">﹀</span></div>
+        <div class="cvs-step-detail">
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
+          <p class="step-blurb">MORE INFO COMING SOON!</p>
+        </div>
+      </div>
+      <div class="cvs-step-card" onclick="toggleStep(this)">
+        <div class="cvs-step-front"><span class="step-pill">Step 2</span><h3>My Role</h3><p>Responsibilities · Team · Collaboration</p><span class="step-arrow">﹀</span></div>
+        <div class="cvs-step-detail">
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
+          <p class="step-blurb">MORE INFO COMING SOON!</p>
+        </div>
+      </div>
+      <div class="cvs-step-card" onclick="toggleStep(this)">
+        <div class="cvs-step-front"><span class="step-pill">Step 3</span><h3>Work</h3><p>Projects · Process · Outcomes</p><span class="step-arrow">﹀</span></div>
+        <div class="cvs-step-detail">
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
+          <p class="step-blurb">MORE INFO COMING SOON!</p>
+        </div>
+      </div>
+      <div class="cvs-step-card" onclick="toggleStep(this)">
+        <div class="cvs-step-front"><span class="step-pill">Step 4</span><h3>Reflection</h3><p>Impact · Learnings · Next steps</p><span class="step-arrow">﹀</span></div>
+        <div class="cvs-step-detail">
+          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
+          <p class="step-blurb">MORE INFO COMING SOON!</p>
+        </div>
+      </div>
+    </div>
+    <h2>Highlights</h2>
+    <div class="final-prototypes">
+      <div class="proto-photos">
+        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
+        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
+        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
+      </div>
+      <p class="proto-blurb">More info coming soon! </p>
+    </div>
+  </div>
+  <footer>
+    <h2>Let's Connect! </h2>
+    <div class="footer-links"><a href="your-resume.pdf" target="_blank" class="footer-btn">Resume</a><a href="mailto:gabrielanorwood2026@u.northwestern.edu" class="footer-btn">gabrielanorwood2026@u.northwestern.edu</a><a href="https://www.linkedin.com/in/your-profile" target="_blank" class="footer-btn">LinkedIn</a></div>
+  </footer>
+</div>
+
 
 
 <!-- ══════════════════════
