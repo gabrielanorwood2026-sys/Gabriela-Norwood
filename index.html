@@ -917,7 +917,7 @@
     }
 
 /* ═══ PROFESSIONAL REFRESH (overrides) ═══ */
-:root{--sky:#e6eff7;--sky-mid:#b9d3ea;--blue:#2f6db0;--blue-dark:#1b4b80;--cream:#faf9f6;--warm-tan:#f2efe9;--sage:#a9bd95;--sage-light:#e6eddd;--coral:#b8643c;--charcoal:#1c2430;--gray:#5d6673;--light-gray:#e3e0d9;--radius-sm:4px;--radius-md:6px;--radius-lg:8px}
+:root{--sky:#e8f0f6;--sky-mid:#b4d0e6;--blue:#2b6cb0;--blue-dark:#16406b;--cream:#fcfaf6;--warm-tan:#f5efe6;--sage:#a9bd95;--sage-light:#e6eddd;--coral:#e0862f;--charcoal:#16293d;--gray:#566474;--light-gray:#e6e0d6;--radius-sm:4px;--radius-md:6px;--radius-lg:8px}
 body{font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 h1,h2,h3,h4,.section-title{font-family:'Fraunces',serif;letter-spacing:-.015em;font-weight:500}
 nav{padding:1.1rem 3rem;background:rgba(250,249,246,.92)}
@@ -926,7 +926,7 @@ nav{padding:1.1rem 3rem;background:rgba(250,249,246,.92)}
 .nav-links a{font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:.35rem 0;border-radius:0;border-bottom:1px solid transparent;color:var(--gray)}
 .nav-links a:hover{background:none;color:var(--charcoal);border-bottom-color:var(--charcoal)}
 .nav-links a.active-nav{background:none;color:var(--charcoal);border-bottom-color:var(--blue)}
-.hero-card{left:4rem;right:auto;bottom:4rem;max-width:560px;padding:2.4rem 2.6rem;border-radius:var(--radius-md);background:rgba(250,249,246,.94);border-left:3px solid var(--blue);box-shadow:0 20px 60px rgba(20,30,45,.14)}
+.hero-card{left:4rem;right:auto;bottom:1.75rem;max-width:560px;padding:2.4rem 2.6rem;border-radius:var(--radius-md);background:rgba(250,249,246,.94);border-left:3px solid var(--blue);box-shadow:0 20px 60px rgba(20,30,45,.14)}
 .hero-card h1{font-size:clamp(2rem,3.4vw,2.9rem);font-weight:500;margin-bottom:1rem}
 .hero-card h1 span{font-style:italic}
 .hero-card p,.hero-card p:first-of-type,.hero-card p:nth-of-type(2){font-size:.95rem;font-weight:400;line-height:1.7;color:var(--gray)}
@@ -973,6 +973,11 @@ footer{padding:4rem 2rem}
 footer h2{font-size:1.9rem}
 .footer-btn{border:1px solid rgba(255,255,255,.35);color:#fff!important;border-radius:2px;font-size:.78rem;letter-spacing:.06em;padding:.65rem 1.3rem}
 .footer-btn:hover{background:#fff!important;color:var(--charcoal)!important}
+.timeline-header{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap;max-width:1100px;margin:0 auto 1rem;padding:0 2rem}
+.timeline-header h3{font-size:1.35rem;font-weight:500}
+.timeline-header span{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gray)}
+.big-proj-card{border-top:3px solid var(--blue)}
+.big-proj-card.theatre{border-top-color:var(--coral)}
   </style>
 </head>
 <body>
@@ -1016,6 +1021,7 @@ footer h2{font-size:1.9rem}
     <div id="journey-bubble" style="max-width:780px;margin:0 auto 2.5rem;background:#fff;border-radius:var(--radius-lg);padding:1.8rem 2.5rem;box-shadow:0 8px 32px rgba(74,144,217,0.13),0 2px 8px rgba(0,0,0,0.06);border:1px solid rgba(74,144,217,0.12);">
       <p style="text-align:center;font-size:0.88rem;line-height:1.8;color:var(--charcoal);margin:0;">As a theatre and engineering major, my ability to connect with the user and explore the emotional and behavioral landscape of their experiences with products and environments has enabled me to design products and experiences that solve the problems that provoke emotional reactions (anger, sadness, frustration, and more) and invite users to reframe mundane tasks into playful, fun experiences.</p>
     </div>
+    <div class="timeline-header"><h3>Timeline</h3><span>Drag or scroll to explore &middot; click any entry to open it</span></div>
     <div class="timeline-wrapper" id="timelineWrapper">
       <div class="timeline-bg"><div class="timeline-bg-inner"></div></div>
       <div class="timeline-scroll">
@@ -1154,32 +1160,32 @@ footer h2{font-size:1.9rem}
       </div>
 
       <!-- Row 2 — hidden but not deleted -->
-      <div class="big-proj-card" onclick="showProject('wagner')" data-cat="storytelling" style="display:none;">
+      <div class="big-proj-card" onclick="showProject('wagner')" data-cat="storytelling">
         <img src="Wagner Farm House Interior Simulation.png" alt="Wagner Farm House">
         <div class="card-empty"><span>🏡</span><small>Wagner Farm House<br><em>Add your photo</em></small></div>
         <div class="card-overlay"><div class="card-overlay-text">Wagner Farm House</div></div>
       </div>
 
-      <div class="big-proj-card" onclick="showProject('focal')" data-cat="product mechanical" style="display:none;">
+      <div class="big-proj-card" onclick="showProject('focal')" data-cat="product mechanical">
         <img src="Skydome Exterior.png" alt="Focal Point">
         <div class="card-empty"><span>💡</span><small>Focal Point<br><em>Add your photo</em></small></div>
         <div class="card-overlay"><div class="card-overlay-text">Focal Point Internship</div></div>
       </div>
 
-      <div class="big-proj-card" onclick="showProject('theatre2')" data-cat="theatre storytelling" style="display:none;">
+      <div class="big-proj-card" onclick="showProject('theatre2')" data-cat="theatre storytelling">
         <img src="Opening Card Theatre.jpg" alt="Image of Theatre Set">
         <div class="card-overlay"><div class="card-overlay-text">Winter Guard Play</div></div>
       </div>
 
-      <div class="big-proj-card" onclick="showProject('revolutionists')" data-cat="theatre storytelling" style="display:none;">
+      <div class="big-proj-card theatre" onclick="showProject('revolutionists')" data-cat="theatre storytelling">
         <div class="card-empty"><small>Theatre: The Revolutionists Play<br><em>Add your photo</em></small></div>
         <div class="card-overlay"><div class="card-overlay-text">Theatre: The Revolutionists Play</div></div>
       </div>
-      <div class="big-proj-card" onclick="showProject('dancenation')" data-cat="theatre storytelling" style="display:none;">
+      <div class="big-proj-card theatre" onclick="showProject('dancenation')" data-cat="theatre storytelling">
         <div class="card-empty"><small>Theatre: Dance Nation Play<br><em>Add your photo</em></small></div>
         <div class="card-overlay"><div class="card-overlay-text">Theatre: Dance Nation Play</div></div>
       </div>
-      <div class="big-proj-card" onclick="showProject('sisyphus')" data-cat="theatre storytelling" style="display:none;">
+      <div class="big-proj-card theatre" onclick="showProject('sisyphus')" data-cat="theatre storytelling">
         <div class="card-empty"><small>Theatre: One Must Imagine Sisyphus Play<br><em>Add your photo</em></small></div>
         <div class="card-overlay"><div class="card-overlay-text">Theatre: One Must Imagine Sisyphus Play</div></div>
       </div>
@@ -2617,7 +2623,7 @@ footer h2{font-size:1.9rem}
           <span>TECHO Argentina</span>
           <span>Summer Internship</span>
         </div>
-        <h1>TECHO Argentina Summer Internship</h1>
+        <h1>Summer Internship with TECHO in Salta, Argentina</h1>
         <p class="lead">Add your project tagline here — a one or two sentence description of the internship and your role in it.</p>
         <div class="tag-list">
           <span class="tag">Internship</span><span class="tag">Argentina</span>
