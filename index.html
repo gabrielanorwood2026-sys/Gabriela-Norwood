@@ -1009,6 +1009,11 @@ footer{background:var(--blue-dark)}
 .act-figure{min-height:220px;margin-top:1.5rem}
 .act-video{min-height:260px;margin-bottom:2rem}
 @media(max-width:700px){.act-details,.act-gallery{grid-template-columns:1fr}}
+.act-gallery figure,.act-company{margin:0}
+.act-gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;display:block}
+.act-gallery .act-wide img{aspect-ratio:16/9}
+.act-gallery figcaption,.act-company figcaption{font-size:.8rem;color:var(--gray);margin-top:.4rem}
+.act-company{margin-bottom:3rem}.act-company img{width:100%;border-radius:6px;display:block}
   </style>
 </head>
 <body>
@@ -1098,7 +1103,7 @@ footer{background:var(--blue-dark)}
             <div class="timeline-event above clickable" style="--i:2" onclick="showProject('techo')">TECHO Argentina Summer Internship</div>
             <div class="timeline-event below clickable t" style="--i:3" onclick="showProject('dancenation')">Theatre: Dance Nation</div>
             <div class="timeline-event below clickable t" style="--i:5" onclick="showProject('sisyphus')">Theatre: One Must Imagine Sisyphus Play</div>
-            <div class="timeline-event above clickable t" style="--i:4" onclick="showProject('rootwomen')">Theatre: Root Women</div>
+            <div class="timeline-event above clickable t" style="--i:4" onclick="showProject('rootwoman')">Theatre: Rootwoman</div>
           </div>
         </div>
       </div>
@@ -1180,7 +1185,7 @@ footer{background:var(--blue-dark)}
       <div class="big-proj-card" onclick="showProject('cvs')" data-cat="design">
         <!-- <img src="cvs-bottle.jpg" alt="CVS Bottle"> -->
         <img src="CVS Medicine Bottle.png" alt="New CVS Medicine Bottle Prototype">
-        <div class="card-overlay"><div class="card-overlay-text">CVS Medicine Bottle</div></div>
+        <div class="card-overlay"><div class="card-overlay-text">Marks Co-Op: CVS Medicine Bottle</div></div>
       </div>
 
       <div class="big-proj-card" onclick="showProject('turtles')" data-cat="mechanical">
@@ -1204,29 +1209,29 @@ footer{background:var(--blue-dark)}
       <div class="big-proj-card" onclick="showProject('focal')" data-cat="design mechanical">
         <img src="Skydome Exterior.png" alt="Focal Point">
         <div class="card-empty"><span>💡</span><small><em>Add your photo</em></small></div>
-        <div class="card-overlay"><div class="card-overlay-text">Focal Point Internship</div></div>
+        <div class="card-overlay"><div class="card-overlay-text">Focal Point Summer Internship</div></div>
       </div>
 
       <div class="big-proj-card" onclick="showProject('theatre2')" data-cat="design theatre">
         <img src="Opening Card Theatre.jpg" alt="Image of Theatre Set">
-        <div class="card-overlay"><div class="card-overlay-text">Winter Guard Play</div></div>
+        <div class="card-overlay"><div class="card-overlay-text">Winter Guard Play Scenic Design</div></div>
       </div>
 
       <div class="big-proj-card theatre" onclick="showProject('revolutionists')" data-cat="theatre">
-        <div class="card-empty"><small><em>Add your photo</em></small></div>
+        <img src="revolutionists-hero.jpg" alt="revolutionists">
         <div class="card-overlay"><div class="card-overlay-text">Theatre: The Revolutionists</div></div>
       </div>
       <div class="big-proj-card theatre" onclick="showProject('dancenation')" data-cat="theatre">
-        <div class="card-empty"><small><em>Add your photo</em></small></div>
+        <img src="dancenation-hero.jpg" alt="dancenation">
         <div class="card-overlay"><div class="card-overlay-text">Theatre: Dance Nation</div></div>
       </div>
       <div class="big-proj-card theatre" onclick="showProject('sisyphus')" data-cat="theatre">
-        <div class="card-empty"><small><em>Add your photo</em></small></div>
+        <img src="sisyphus-hero.jpg" alt="sisyphus">
         <div class="card-overlay"><div class="card-overlay-text">Theatre: One Must Imagine Sisyphus Play</div></div>
       </div>
-      <div class="big-proj-card theatre" onclick="showProject('rootwomen')" data-cat="theatre">
-        <div class="card-empty"><small><em>Add your photo</em></small></div>
-        <div class="card-overlay"><div class="card-overlay-text">Theatre: Root Women</div></div>
+      <div class="big-proj-card theatre" onclick="showProject('rootwoman')" data-cat="theatre">
+        <img src="rootwoman-hero.jpg" alt="rootwoman" style="object-fit:contain;background:#432a0c;">
+        <div class="card-overlay"><div class="card-overlay-text">Theatre: Rootwoman</div></div>
       </div>
     </div><!-- /big-proj-grid -->
 
@@ -2399,24 +2404,28 @@ footer{background:var(--blue-dark)}
         <button class="back-btn" onclick="showAllProjects()">←</button>
         <div class="cvs-meta"><span>Theatre · Performance</span><span>2023</span></div>
         <h1>The Revolutionists Play</h1>
-        <p class="lead">A comedy by Lauren Gunderson following four women caught up in the French Revolution.</p>
+        <p class="lead">A dark comedy that imagines four women intersecting in Paris during the French Revolution's Reign of Terror.</p>
         <dl class="act-details">
-          <div><dt>Role</dt><dd><span class="ph">Add character name</span></dd></div>
+          <div><dt>Role</dt><dd>Marianne Angelle</dd></div>
           <div><dt>Playwright</dt><dd>Lauren Gunderson</dd></div>
-          <div><dt>Director</dt><dd><span class="ph">Add director</span></dd></div>
-          <div><dt>Company / Venue</dt><dd><span class="ph">Add company or venue</span></dd></div>
+          <div><dt>Director</dt><dd>Jasmine B. Gunter</dd></div>
+          <div><dt>Company / Venue</dt><dd>Wirtz Theatre MFA Collaboration Series</dd></div>
         </dl>
       </div>
-      <div class="cvs-hero-img"><div class="cvs-hero-placeholder">Add your best production photo<br><small>&lt;img src="revolutionists-hero.jpg"&gt;</small></div></div>
+      <div class="cvs-hero-img"><img src="revolutionists-hero.jpg" alt="Production photo from The Revolutionists" style="width:100%;display:block;height:360px;object-fit:cover;border-radius:6px;"></div>
     </div>
   </div>
   <div class="project-body act-body">
     <h2>Production Photos</h2>
     <div class="act-gallery">
-      <div class="img-placeholder act-wide">Add production photo</div>
-      <div class="img-placeholder">Add production photo</div>
-      <div class="img-placeholder">Add production photo</div>
-    </div>
+      <figure class="act-wide"><img src="revolutionists-1.jpg" alt="Production photo from The Revolutionists" style="object-position:50% 50%"></figure>
+      <figure class=""><img src="revolutionists-2.jpg" alt="Production photo from The Revolutionists" style="object-position:50% 30%"></figure>
+      <figure class=""><img src="revolutionists-3.jpg" alt="Production photo from The Revolutionists" style="object-position:50% 50%"></figure>
+      <figure class=""><img src="revolutionists-4.jpg" alt="Production photo from The Revolutionists" style="object-position:50% 50%"></figure>
+      <figure class=""><img src="revolutionists-5.jpg" alt="Production photo from The Revolutionists" style="object-position:50% 50%"></figure>
+      </div>
+    <h2>The Company</h2>
+    <figure class="act-company"><img src="revolutionists-cast.jpg" alt="Full cast of The Revolutionists"><figcaption>The full cast of The Revolutionists</figcaption></figure>
     <blockquote class="act-quote"><span class="ph">Add a line from a director, castmate, or review.</span><cite><span class="ph">Name, role</span></cite></blockquote>
     <h2>My Approach</h2>
     <div class="act-prose">
@@ -2457,16 +2466,20 @@ footer{background:var(--blue-dark)}
           <div><dt>Company / Venue</dt><dd><span class="ph">Add company or venue</span></dd></div>
         </dl>
       </div>
-      <div class="cvs-hero-img"><div class="cvs-hero-placeholder">Add your best production photo<br><small>&lt;img src="dancenation-hero.jpg"&gt;</small></div></div>
+      <div class="cvs-hero-img"><img src="dancenation-hero.jpg" alt="Production photo from Dance Nation" style="width:100%;display:block;height:360px;object-fit:cover;border-radius:6px;"></div>
     </div>
   </div>
   <div class="project-body act-body">
     <h2>Production Photos</h2>
     <div class="act-gallery">
-      <div class="img-placeholder act-wide">Add production photo</div>
-      <div class="img-placeholder">Add production photo</div>
-      <div class="img-placeholder">Add production photo</div>
-    </div>
+      <figure class="act-wide"><img src="dancenation-1.jpg" alt="Production photo from Dance Nation" style="object-position:50% 50%"></figure>
+      <figure class=""><img src="dancenation-2.jpg" alt="Production photo from Dance Nation" style="object-position:50% 50%"></figure>
+      <figure class=""><img src="dancenation-3.jpg" alt="Production photo from Dance Nation" style="object-position:50% 50%"></figure>
+      <figure class=""><img src="dancenation-4.jpg" alt="Production photo from Dance Nation" style="object-position:50% 50%"></figure>
+      <figure class=""><img src="dancenation-5.jpg" alt="Production photo from Dance Nation" style="object-position:50% 50%"></figure>
+      </div>
+    <h2>The Company</h2>
+    <figure class="act-company"><img src="dancenation-cast.jpg" alt="Full cast of Dance Nation"><figcaption>The full cast of Dance Nation</figcaption></figure>
     <blockquote class="act-quote"><span class="ph">Add a line from a director, castmate, or review.</span><cite><span class="ph">Name, role</span></cite></blockquote>
     <h2>My Approach</h2>
     <div class="act-prose">
@@ -2507,16 +2520,20 @@ footer{background:var(--blue-dark)}
           <div><dt>Company / Venue</dt><dd><span class="ph">Add company or venue</span></dd></div>
         </dl>
       </div>
-      <div class="cvs-hero-img"><div class="cvs-hero-placeholder">Add your best production photo<br><small>&lt;img src="sisyphus-hero.jpg"&gt;</small></div></div>
+      <div class="cvs-hero-img"><img src="sisyphus-hero.jpg" alt="Production photo from One Must Imagine Sisyphus" style="width:100%;display:block;height:360px;object-fit:cover;border-radius:6px;"></div>
     </div>
   </div>
   <div class="project-body act-body">
     <h2>Production Photos</h2>
     <div class="act-gallery">
-      <div class="img-placeholder act-wide">Add production photo</div>
-      <div class="img-placeholder">Add production photo</div>
-      <div class="img-placeholder">Add production photo</div>
-    </div>
+      <figure class="act-wide"><img src="sisyphus-1.jpg" alt="Production photo from One Must Imagine Sisyphus" style="object-position:50% 50%"></figure>
+      <figure class=""><img src="sisyphus-2.jpg" alt="Production photo from One Must Imagine Sisyphus" style="object-position:50% 30%"><figcaption><span class="ph">Add character name</span></figcaption></figure>
+      <figure class=""><img src="sisyphus-3.jpg" alt="Production photo from One Must Imagine Sisyphus" style="object-position:50% 50%"><figcaption><span class="ph">Add character name</span></figcaption></figure>
+      <figure class=""><img src="sisyphus-4.jpg" alt="Production photo from One Must Imagine Sisyphus" style="object-position:50% 50%"></figure>
+      <figure class=""><img src="sisyphus-5.jpg" alt="Production photo from One Must Imagine Sisyphus" style="object-position:50% 50%"></figure>
+      </div>
+    <h2>The Company</h2>
+    <figure class="act-company"><img src="sisyphus-cast.jpg" alt="Full cast of One Must Imagine Sisyphus"><figcaption>The full cast of One Must Imagine Sisyphus</figcaption></figure>
     <blockquote class="act-quote"><span class="ph">Add a line from a director, castmate, or review.</span><cite><span class="ph">Name, role</span></cite></blockquote>
     <h2>My Approach</h2>
     <div class="act-prose">
@@ -2601,8 +2618,8 @@ footer{background:var(--blue-dark)}
 
 
 
-<!-- THEATRE: ROOT WOMEN -->
-<div id="project-rootwomen" class="page project-detail-page perf">
+<!-- THEATRE: ROOTWOMAN -->
+<div id="project-rootwoman" class="page project-detail-page perf">
   <nav>
     <a href="#" class="nav-logo" onclick="showPage('home-page');return false;">Gabriela Norwood</a>
     <div class="nav-links"><a href="#" onclick="showAllProjects();return false;">Projects</a><a href="#" onclick="showPage('about-page');return false;">About Me</a>
@@ -2612,32 +2629,26 @@ footer{background:var(--blue-dark)}
     <div class="cvs-hero-inner">
       <div>
         <button class="back-btn" onclick="showAllProjects()">←</button>
-        <div class="cvs-meta"><span>Theatre · Performance</span><span>2026</span></div>
-        <h1>Root Women</h1>
-        <p class="lead"><span class="ph">Add a one-line description of the production.</span></p>
+        <div class="cvs-meta"><span>Theatre · Performance</span><span>October 8, 2026</span></div>
+        <h1>Rootwoman</h1>
+        <p class="lead">A staged reading of Angela Shannon Preston’s play.</p>
         <dl class="act-details">
           <div><dt>Role</dt><dd><span class="ph">Add character name</span></dd></div>
-          <div><dt>Playwright</dt><dd><span class="ph">Add playwright</span></dd></div>
+          <div><dt>Playwright</dt><dd>Angela Shannon Preston</dd></div>
           <div><dt>Director</dt><dd><span class="ph">Add director</span></dd></div>
-          <div><dt>Company / Venue</dt><dd><span class="ph">Add company or venue</span></dd></div>
+          <div><dt>Company / Venue</dt><dd>Staged reading · Wirtz Room 101, Evanston, IL</dd></div>
         </dl>
       </div>
-      <div class="cvs-hero-img"><div class="cvs-hero-placeholder">Add your best production photo<br><small>&lt;img src="rootwomen-hero.jpg"&gt;</small></div></div>
+      <div class="cvs-hero-img"><img src="rootwoman-hero.jpg" alt="Poster for Rootwoman, a staged reading by Angela Shannon Preston" style="width:100%;display:block;height:440px;object-fit:contain;background:#432a0c;border-radius:6px;"></div>
     </div>
   </div>
   <div class="project-body act-body">
-    <h2>Production Photos</h2>
-    <div class="act-gallery">
-      <div class="img-placeholder act-wide">Add production photo</div>
-      <div class="img-placeholder">Add production photo</div>
-      <div class="img-placeholder">Add production photo</div>
-    </div>
     <blockquote class="act-quote"><span class="ph">Add a line from a director, castmate, or review.</span><cite><span class="ph">Name, role</span></cite></blockquote>
     <h2>My Approach</h2>
     <div class="act-prose">
       <p class="act-lead">I start every role the same way: a close text analysis, then Laban scoring mapped to the beats of each scene.</p>
       <p>I read the script closely before rehearsal, tracking what the character wants, what they’re avoiding, and how the language moves, and I break each scene into beats. Then I score every beat with Laban’s effort qualities (weight, time, space and flow) so intention becomes something physical: how I move, where I breathe, when I hold still.</p>
-      <p><span class="ph">Add a few sentences about what this work revealed about your character in Root Women.</span></p>
+      <p><span class="ph">Add a few sentences about what this work revealed about your character in Rootwoman.</span></p>
       <div class="img-placeholder act-figure">Add a page from your scored script<br><small>beats + Laban notes</small></div>
     </div>
     <h2>In Motion</h2>
