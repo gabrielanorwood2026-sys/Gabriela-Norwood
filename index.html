@@ -992,6 +992,23 @@ footer{background:var(--blue-dark)}
 .timeline-header{justify-content:center}
 .big-proj-card .card-overlay{opacity:1;background:linear-gradient(to top,rgba(20,24,28,.78) 0%,rgba(20,24,28,.25) 38%,transparent 62%)}
 .card-overlay-text{font-size:.98rem;line-height:1.3;text-shadow:0 1px 6px rgba(0,0,0,.35)}
+
+/* ═══ ACTING PAGES: editorial, less structured ═══ */
+.ph{color:var(--gray);font-style:italic}
+.act-details{margin:1.5rem 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem 1.5rem}
+.act-details dt{font-size:.68rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--blue-dark);margin-bottom:.15rem}
+.act-details dd{margin:0;font-size:.95rem;color:var(--charcoal)}
+.act-gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-bottom:3rem}
+.act-gallery .act-wide{grid-column:1 / -1;min-height:320px}
+.act-gallery .img-placeholder{min-height:200px}
+.act-quote{margin:0 0 3rem;padding:.4rem 0 .4rem 1.5rem;border-left:3px solid var(--blue);font-family:'Newsreader',serif;font-size:1.5rem;line-height:1.45;color:var(--charcoal)}
+.act-quote cite{display:block;margin-top:.7rem;font-family:'Figtree',sans-serif;font-style:normal;font-size:.82rem;letter-spacing:.06em;color:var(--gray)}
+.act-prose{max-width:680px;margin-bottom:3rem}
+.act-prose p{font-size:1.02rem;line-height:1.85;color:var(--gray);margin-bottom:1.1rem}
+.act-prose .act-lead{font-family:'Newsreader',serif;font-size:1.5rem;line-height:1.45;color:var(--charcoal)}
+.act-figure{min-height:220px;margin-top:1.5rem}
+.act-video{min-height:260px;margin-bottom:2rem}
+@media(max-width:700px){.act-details,.act-gallery{grid-template-columns:1fr}}
   </style>
 </head>
 <body>
@@ -2380,70 +2397,36 @@ footer{background:var(--blue-dark)}
     <div class="cvs-hero-inner">
       <div>
         <button class="back-btn" onclick="showAllProjects()">←</button>
-        <div class="cvs-meta">
-          <span>Northwestern University · Theatre</span>
-          <span>2023</span>
-        </div>
-        <h1>Theatre: The Revolutionists</h1>
-        <p class="lead">Add your project tagline here — a one or two sentence description of the production and your role in it.</p>
-        <div class="tag-list">
-          <span class="tag">Theatre</span><span class="tag">Storytelling</span><span class="tag">Performance</span>
-        </div>
+        <div class="cvs-meta"><span>Theatre · Performance</span><span>2023</span></div>
+        <h1>The Revolutionists Play</h1>
+        <p class="lead">A comedy by Lauren Gunderson following four women caught up in the French Revolution.</p>
+        <dl class="act-details">
+          <div><dt>Role</dt><dd><span class="ph">Add character name</span></dd></div>
+          <div><dt>Playwright</dt><dd>Lauren Gunderson</dd></div>
+          <div><dt>Director</dt><dd><span class="ph">Add director</span></dd></div>
+          <div><dt>Company / Venue</dt><dd><span class="ph">Add company or venue</span></dd></div>
+        </dl>
       </div>
-      <div class="cvs-hero-img">
-        <div class="cvs-hero-placeholder">MORE INFO COMING SOON!<br><small>&lt;img src="revolutionists-hero.jpg"&gt;</small></div>
-      </div>
+      <div class="cvs-hero-img"><div class="cvs-hero-placeholder">Add your best production photo<br><small>&lt;img src="revolutionists-hero.jpg"&gt;</small></div></div>
     </div>
   </div>
-  <div class="project-body">
-    <div class="cvs-problem">
-      <div class="cvs-problem-icon"></div>
-      <div>
-        <p class="cvs-problem-label">The Production</p>
-        <p class="cvs-problem-text">MORE INFO COMING SOON!</p>
-      </div>
+  <div class="project-body act-body">
+    <h2>Production Photos</h2>
+    <div class="act-gallery">
+      <div class="img-placeholder act-wide">Add production photo</div>
+      <div class="img-placeholder">Add production photo</div>
+      <div class="img-placeholder">Add production photo</div>
     </div>
-    <h2>The Process</h2>
-    <p style="font-size:0.88rem;color:var(--gray);margin-bottom:1.5rem;margin-top:-0.5rem;">Click each step to learn more ↓</p>
-    <div class="cvs-steps">
-      <div class="cvs-step-card" onclick="toggleStep(this)">
-        <div class="cvs-step-front"><span class="step-pill">Step 1</span><h3>Concept</h3><p>Script analysis · Character development · Research</p><span class="step-arrow">﹀</span></div>
-        <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
-          <p class="step-blurb">MORE INFO COMING SOON!</p>
-        </div>
-      </div>
-      <div class="cvs-step-card" onclick="toggleStep(this)">
-        <div class="cvs-step-front"><span class="step-pill">Step 2</span><h3>Rehearsal</h3><p>Blocking · Character work · Collaboration</p><span class="step-arrow">﹀</span></div>
-        <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
-          <p class="step-blurb">MORE INFO COMING SOON!</p>
-        </div>
-      </div>
-      <div class="cvs-step-card" onclick="toggleStep(this)">
-        <div class="cvs-step-front"><span class="step-pill">Step 3</span><h3>Production</h3><p>Tech week · Costumes · Set &amp; lighting</p><span class="step-arrow">﹀</span></div>
-        <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
-          <p class="step-blurb">MORE INFO COMING SOON!</p>
-        </div>
-      </div>
-      <div class="cvs-step-card" onclick="toggleStep(this)">
-        <div class="cvs-step-front"><span class="step-pill">Step 4</span><h3>Performance</h3><p>Opening night · Run · Reflection</p><span class="step-arrow">﹀</span></div>
-        <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
-          <p class="step-blurb">MORE INFO COMING SOON!</p>
-        </div>
-      </div>
+    <blockquote class="act-quote"><span class="ph">Add a line from a director, castmate, or review.</span><cite><span class="ph">Name, role</span></cite></blockquote>
+    <h2>My Approach</h2>
+    <div class="act-prose">
+      <p class="act-lead">I start every role the same way: a close text analysis, then Laban scoring mapped to the beats of each scene.</p>
+      <p>I read the script closely before rehearsal, tracking what the character wants, what they’re avoiding, and how the language moves, and I break each scene into beats. Then I score every beat with Laban’s effort qualities (weight, time, space and flow) so intention becomes something physical: how I move, where I breathe, when I hold still.</p>
+      <p><span class="ph">Add a few sentences about what this work revealed about your character in The Revolutionists Play.</span></p>
+      <div class="img-placeholder act-figure">Add a page from your scored script<br><small>beats + Laban notes</small></div>
     </div>
-    <h2>Performance</h2>
-    <div class="final-prototypes">
-      <div class="proto-photos">
-        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
-        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
-        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
-      </div>
-      <p class="proto-blurb">More info coming soon! </p>
-    </div>
+    <h2>In Motion</h2>
+    <div class="img-placeholder act-video">Add a video link or clip from the show<br><small>YouTube or Vimeo embed</small></div>
   </div>
   <footer>
     <h2>Let's Connect! </h2>
@@ -2464,70 +2447,36 @@ footer{background:var(--blue-dark)}
     <div class="cvs-hero-inner">
       <div>
         <button class="back-btn" onclick="showAllProjects()">←</button>
-        <div class="cvs-meta">
-          <span>Northwestern University · Theatre</span>
-          <span>2026</span>
-        </div>
-        <h1>Theatre: Dance Nation</h1>
-        <p class="lead">Add your project tagline here — a one or two sentence description of the production and your role in it.</p>
-        <div class="tag-list">
-          <span class="tag">Theatre</span><span class="tag">Storytelling</span><span class="tag">Performance</span>
-        </div>
+        <div class="cvs-meta"><span>Theatre · Performance</span><span>2026</span></div>
+        <h1>Dance Nation Play</h1>
+        <p class="lead">A play by Clare Barron about a team of pre-teen competitive dancers.</p>
+        <dl class="act-details">
+          <div><dt>Role</dt><dd><span class="ph">Add character name</span></dd></div>
+          <div><dt>Playwright</dt><dd>Clare Barron</dd></div>
+          <div><dt>Director</dt><dd><span class="ph">Add director</span></dd></div>
+          <div><dt>Company / Venue</dt><dd><span class="ph">Add company or venue</span></dd></div>
+        </dl>
       </div>
-      <div class="cvs-hero-img">
-        <div class="cvs-hero-placeholder">MORE INFO COMING SOON!<br><small>&lt;img src="dancenation-hero.jpg"&gt;</small></div>
-      </div>
+      <div class="cvs-hero-img"><div class="cvs-hero-placeholder">Add your best production photo<br><small>&lt;img src="dancenation-hero.jpg"&gt;</small></div></div>
     </div>
   </div>
-  <div class="project-body">
-    <div class="cvs-problem">
-      <div class="cvs-problem-icon"></div>
-      <div>
-        <p class="cvs-problem-label">The Production</p>
-        <p class="cvs-problem-text">MORE INFO COMING SOON!</p>
-      </div>
+  <div class="project-body act-body">
+    <h2>Production Photos</h2>
+    <div class="act-gallery">
+      <div class="img-placeholder act-wide">Add production photo</div>
+      <div class="img-placeholder">Add production photo</div>
+      <div class="img-placeholder">Add production photo</div>
     </div>
-    <h2>The Process</h2>
-    <p style="font-size:0.88rem;color:var(--gray);margin-bottom:1.5rem;margin-top:-0.5rem;">Click each step to learn more ↓</p>
-    <div class="cvs-steps">
-      <div class="cvs-step-card" onclick="toggleStep(this)">
-        <div class="cvs-step-front"><span class="step-pill">Step 1</span><h3>Concept</h3><p>Script analysis · Character development · Research</p><span class="step-arrow">﹀</span></div>
-        <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
-          <p class="step-blurb">MORE INFO COMING SOON!</p>
-        </div>
-      </div>
-      <div class="cvs-step-card" onclick="toggleStep(this)">
-        <div class="cvs-step-front"><span class="step-pill">Step 2</span><h3>Rehearsal</h3><p>Blocking · Character work · Collaboration</p><span class="step-arrow">﹀</span></div>
-        <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
-          <p class="step-blurb">MORE INFO COMING SOON!</p>
-        </div>
-      </div>
-      <div class="cvs-step-card" onclick="toggleStep(this)">
-        <div class="cvs-step-front"><span class="step-pill">Step 3</span><h3>Production</h3><p>Tech week · Costumes · Set &amp; lighting</p><span class="step-arrow">﹀</span></div>
-        <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
-          <p class="step-blurb">MORE INFO COMING SOON!</p>
-        </div>
-      </div>
-      <div class="cvs-step-card" onclick="toggleStep(this)">
-        <div class="cvs-step-front"><span class="step-pill">Step 4</span><h3>Performance</h3><p>Opening night · Run · Reflection</p><span class="step-arrow">﹀</span></div>
-        <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
-          <p class="step-blurb">MORE INFO COMING SOON!</p>
-        </div>
-      </div>
+    <blockquote class="act-quote"><span class="ph">Add a line from a director, castmate, or review.</span><cite><span class="ph">Name, role</span></cite></blockquote>
+    <h2>My Approach</h2>
+    <div class="act-prose">
+      <p class="act-lead">I start every role the same way: a close text analysis, then Laban scoring mapped to the beats of each scene.</p>
+      <p>I read the script closely before rehearsal, tracking what the character wants, what they’re avoiding, and how the language moves, and I break each scene into beats. Then I score every beat with Laban’s effort qualities (weight, time, space and flow) so intention becomes something physical: how I move, where I breathe, when I hold still.</p>
+      <p><span class="ph">Add a few sentences about what this work revealed about your character in Dance Nation Play.</span></p>
+      <div class="img-placeholder act-figure">Add a page from your scored script<br><small>beats + Laban notes</small></div>
     </div>
-    <h2>Performance</h2>
-    <div class="final-prototypes">
-      <div class="proto-photos">
-        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
-        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
-        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
-      </div>
-      <p class="proto-blurb">More info coming soon! </p>
-    </div>
+    <h2>In Motion</h2>
+    <div class="img-placeholder act-video">Add a video link or clip from the show<br><small>YouTube or Vimeo embed</small></div>
   </div>
   <footer>
     <h2>Let's Connect! </h2>
@@ -2548,70 +2497,36 @@ footer{background:var(--blue-dark)}
     <div class="cvs-hero-inner">
       <div>
         <button class="back-btn" onclick="showAllProjects()">←</button>
-        <div class="cvs-meta">
-          <span>Northwestern University · Theatre</span>
-          <span>2026</span>
-        </div>
-        <h1>Theatre: One Must Imagine Sisyphus Play</h1>
-        <p class="lead">Add your project tagline here — a one or two sentence description of the production and your role in it.</p>
-        <div class="tag-list">
-          <span class="tag">Theatre</span><span class="tag">Storytelling</span><span class="tag">Performance</span>
-        </div>
+        <div class="cvs-meta"><span>Theatre · Performance</span><span>2026</span></div>
+        <h1>One Must Imagine Sisyphus Play</h1>
+        <p class="lead"><span class="ph">Add a one-line description of the production.</span></p>
+        <dl class="act-details">
+          <div><dt>Role</dt><dd><span class="ph">Add character name</span></dd></div>
+          <div><dt>Playwright</dt><dd><span class="ph">Add playwright</span></dd></div>
+          <div><dt>Director</dt><dd><span class="ph">Add director</span></dd></div>
+          <div><dt>Company / Venue</dt><dd><span class="ph">Add company or venue</span></dd></div>
+        </dl>
       </div>
-      <div class="cvs-hero-img">
-        <div class="cvs-hero-placeholder">MORE INFO COMING SOON!<br><small>&lt;img src="sisyphus-hero.jpg"&gt;</small></div>
-      </div>
+      <div class="cvs-hero-img"><div class="cvs-hero-placeholder">Add your best production photo<br><small>&lt;img src="sisyphus-hero.jpg"&gt;</small></div></div>
     </div>
   </div>
-  <div class="project-body">
-    <div class="cvs-problem">
-      <div class="cvs-problem-icon"></div>
-      <div>
-        <p class="cvs-problem-label">The Production</p>
-        <p class="cvs-problem-text">MORE INFO COMING SOON!</p>
-      </div>
+  <div class="project-body act-body">
+    <h2>Production Photos</h2>
+    <div class="act-gallery">
+      <div class="img-placeholder act-wide">Add production photo</div>
+      <div class="img-placeholder">Add production photo</div>
+      <div class="img-placeholder">Add production photo</div>
     </div>
-    <h2>The Process</h2>
-    <p style="font-size:0.88rem;color:var(--gray);margin-bottom:1.5rem;margin-top:-0.5rem;">Click each step to learn more ↓</p>
-    <div class="cvs-steps">
-      <div class="cvs-step-card" onclick="toggleStep(this)">
-        <div class="cvs-step-front"><span class="step-pill">Step 1</span><h3>Concept</h3><p>Script analysis · Character development · Research</p><span class="step-arrow">﹀</span></div>
-        <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
-          <p class="step-blurb">MORE INFO COMING SOON!</p>
-        </div>
-      </div>
-      <div class="cvs-step-card" onclick="toggleStep(this)">
-        <div class="cvs-step-front"><span class="step-pill">Step 2</span><h3>Rehearsal</h3><p>Blocking · Character work · Collaboration</p><span class="step-arrow">﹀</span></div>
-        <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
-          <p class="step-blurb">MORE INFO COMING SOON!</p>
-        </div>
-      </div>
-      <div class="cvs-step-card" onclick="toggleStep(this)">
-        <div class="cvs-step-front"><span class="step-pill">Step 3</span><h3>Production</h3><p>Tech week · Costumes · Set &amp; lighting</p><span class="step-arrow">﹀</span></div>
-        <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
-          <p class="step-blurb">MORE INFO COMING SOON!</p>
-        </div>
-      </div>
-      <div class="cvs-step-card" onclick="toggleStep(this)">
-        <div class="cvs-step-front"><span class="step-pill">Step 4</span><h3>Performance</h3><p>Opening night · Run · Reflection</p><span class="step-arrow">﹀</span></div>
-        <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
-          <p class="step-blurb">MORE INFO COMING SOON!</p>
-        </div>
-      </div>
+    <blockquote class="act-quote"><span class="ph">Add a line from a director, castmate, or review.</span><cite><span class="ph">Name, role</span></cite></blockquote>
+    <h2>My Approach</h2>
+    <div class="act-prose">
+      <p class="act-lead">I start every role the same way: a close text analysis, then Laban scoring mapped to the beats of each scene.</p>
+      <p>I read the script closely before rehearsal, tracking what the character wants, what they’re avoiding, and how the language moves, and I break each scene into beats. Then I score every beat with Laban’s effort qualities (weight, time, space and flow) so intention becomes something physical: how I move, where I breathe, when I hold still.</p>
+      <p><span class="ph">Add a few sentences about what this work revealed about your character in One Must Imagine Sisyphus Play.</span></p>
+      <div class="img-placeholder act-figure">Add a page from your scored script<br><small>beats + Laban notes</small></div>
     </div>
-    <h2>Performance</h2>
-    <div class="final-prototypes">
-      <div class="proto-photos">
-        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
-        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
-        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
-      </div>
-      <p class="proto-blurb">More info coming soon! </p>
-    </div>
+    <h2>In Motion</h2>
+    <div class="img-placeholder act-video">Add a video link or clip from the show<br><small>YouTube or Vimeo embed</small></div>
   </div>
   <footer>
     <h2>Let's Connect! </h2>
@@ -2633,69 +2548,49 @@ footer{background:var(--blue-dark)}
     <div class="cvs-hero-inner">
       <div>
         <button class="back-btn" onclick="showAllProjects()">←</button>
-        <div class="cvs-meta">
-          <span>TECHO Argentina</span>
-          <span>Summer Internship</span>
-        </div>
+        <div class="cvs-meta"><span>TECHO Salta, Argentina</span><span>June – August 2026</span></div>
         <h1>Summer Internship with TECHO in Salta, Argentina</h1>
-        <p class="lead">Add your project tagline here — a one or two sentence description of the internship and your role in it.</p>
-        <div class="tag-list">
-          <span class="tag">Internship</span><span class="tag">Argentina</span>
-        </div>
+        <p class="lead">Helping TECHO introduce and communicate a new housing design to the families, volunteers and staff who will live in and build it.</p>
+        <div class="tag-list"><span class="tag">Internship</span><span class="tag">Communication Design</span><span class="tag">Housing</span><span class="tag">Argentina</span></div>
       </div>
-      <div class="cvs-hero-img">
-        <div class="cvs-hero-placeholder">MORE INFO COMING SOON!<br><small>&lt;img src="techo-hero.jpg"&gt;</small></div>
-      </div>
+      <div class="cvs-hero-img"><img src="techo-nueva-2.jpg" alt="Renders of the new TECHO house on stilts with a sloped roof, shown from two angles" style="width:100%;display:block;border-radius:6px;border:1px solid var(--light-gray);height:360px;object-fit:cover;"></div>
     </div>
   </div>
   <div class="project-body">
     <div class="cvs-problem">
       <div class="cvs-problem-icon"></div>
       <div>
-        <p class="cvs-problem-label">The Internship</p>
-        <p class="cvs-problem-text">MORE INFO COMING SOON!</p>
+        <p class="cvs-problem-label">My Assignment</p>
+        <p class="cvs-problem-text">Housing Innovation Adoption &amp; Communication Strategy: How can TECHO successfully introduce and communicate a new housing innovation? I accompanied the housing pilot in Salta, analyzed how different stakeholders perceived the new proposal, and designed communication strategies for its adoption. The deliverable was a Housing Innovation Adoption Toolkit with key messages, community meeting guides and implementation strategies.</p>
       </div>
     </div>
     <h2>The Process</h2>
     <p style="font-size:0.88rem;color:var(--gray);margin-bottom:1.5rem;margin-top:-0.5rem;">Click each step to learn more ↓</p>
     <div class="cvs-steps">
       <div class="cvs-step-card" onclick="toggleStep(this)">
-        <div class="cvs-step-front"><span class="step-pill">Step 1</span><h3>Overview</h3><p>Organization · Context · Goals</p><span class="step-arrow">﹀</span></div>
-        <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
-          <p class="step-blurb">MORE INFO COMING SOON!</p>
-        </div>
+        <div class="cvs-step-front"><span class="step-pill">Step 1</span><h3>Understand</h3><p>Housing pilot · Stakeholder perceptions</p><span class="step-arrow">﹀</span></div>
+        <div class="cvs-step-detail"><p class="step-blurb">TECHO’s new housing design was developed, tested and adopted in several Argentine communities in 2025, and was set to launch with construction in Salta in November 2026. I worked with TECHO Salta’s Programs, Technical and Communications teams to accompany the pilot and analyze how different stakeholders perceived the new proposal.</p></div>
       </div>
       <div class="cvs-step-card" onclick="toggleStep(this)">
-        <div class="cvs-step-front"><span class="step-pill">Step 2</span><h3>My Role</h3><p>Responsibilities · Team · Collaboration</p><span class="step-arrow">﹀</span></div>
-        <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
-          <p class="step-blurb">MORE INFO COMING SOON!</p>
-        </div>
+        <div class="cvs-step-front"><span class="step-pill">Step 2</span><h3>Compare</h3><p>Current vs. new model · Fair framing</p><span class="step-arrow">﹀</span></div>
+        <div class="cvs-step-detail"><img src="techo-guide-table.jpg" alt="Comparison table page of the communication guide showing the current and new house" style="width:100%;display:block;border-radius:6px;border:1px solid var(--light-gray);"><p class="step-blurb" style="margin-top:1rem;">I started by laying the two models side by side across floors, walls, roof, doors and windows, lifespan and the needs each one serves. The new model is designed for easy future expansion and a longer life span (25–30 years vs. 10–15), while the current model remains the right fit for emergency housing.</p></div>
       </div>
       <div class="cvs-step-card" onclick="toggleStep(this)">
-        <div class="cvs-step-front"><span class="step-pill">Step 3</span><h3>Work</h3><p>Projects · Process · Outcomes</p><span class="step-arrow">﹀</span></div>
-        <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
-          <p class="step-blurb">MORE INFO COMING SOON!</p>
-        </div>
+        <div class="cvs-step-front"><span class="step-pill">Step 3</span><h3>Communicate</h3><p>Key messages · Community meeting guide</p><span class="step-arrow">﹀</span></div>
+        <div class="cvs-step-detail"><p class="step-blurb"><strong>Three key messages for staff and volunteers:</strong><br>1. The new design is not better than the old model, just different, so comparisons that suggest winners and losers are avoided.<br>2. Different families have different needs, and each family has a say in choosing the model that fits their situation.<br>3. The new model makes future expansion easy, including added services like sanitation, gas and electricity.<br><br><strong>Community meeting guide:</strong> an opening script that thanks families for their time and uses real photos and examples, answers to frequently asked questions that highlight each house’s features without assigning value, and a closing that points families to the infographics and a feedback questionnaire.</p></div>
       </div>
       <div class="cvs-step-card" onclick="toggleStep(this)">
-        <div class="cvs-step-front"><span class="step-pill">Step 4</span><h3>Reflection</h3><p>Impact · Learnings · Next steps</p><span class="step-arrow">﹀</span></div>
-        <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
-          <p class="step-blurb">MORE INFO COMING SOON!</p>
-        </div>
+        <div class="cvs-step-front"><span class="step-pill">Step 4</span><h3>Design</h3><p>Three visual aids for families</p><span class="step-arrow">﹀</span></div>
+        <div class="cvs-step-detail"><p class="step-blurb">To make the information easy for every family to access, I designed three visual aids: a poster comparing the two housing models with common questions, a process infographic explaining how TECHO works with communities, and a foldable infographic on the qualities of the new home. After meetings, feedback questionnaires are grouped into categories like overcrowding, economic situation and health to see how they shape opinions about the new house.</p></div>
       </div>
     </div>
-    <h2>Highlights</h2>
-    <div class="final-prototypes">
-      <div class="proto-photos">
-        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
-        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
-        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
-      </div>
-      <p class="proto-blurb">More info coming soon! </p>
+    <h2>The Toolkit</h2>
+    <p style="font-size:0.9rem;color:var(--gray);margin:-0.5rem 0 1.5rem;">Created in Spanish for TECHO’s staff, volunteers and the families they work with.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;margin-bottom:2rem;"><div><img src="techo-tipos.jpg" alt="Poster comparing the emergency housing model and the standard model with frequently asked questions" style="width:100%;display:block;border-radius:6px;border:1px solid var(--light-gray);"><p style="font-weight:600;margin:.75rem 0 .25rem;">Tipos de Viviendas</p><p style="font-size:.85rem;color:var(--gray);line-height:1.6;">Poster comparing the two housing models, with answers to families’ most common questions.</p></div><div><img src="techo-proceso.jpg" alt="Infographic showing TECHO’s timeline and the criteria considered for each family" style="width:100%;display:block;border-radius:6px;border:1px solid var(--light-gray);"><p style="font-weight:600;margin:.75rem 0 .25rem;">Nuestro Proceso</p><p style="font-size:.85rem;color:var(--gray);line-height:1.6;">Shows how TECHO works with communities and the six criteria it considers equally for every family.</p></div><div><img src="techo-nueva-1.jpg" alt="Foldable infographic of the new home covering climate, improvements, health, security, time and maintenance" style="width:100%;display:block;border-radius:6px;border:1px solid var(--light-gray);"><p style="font-weight:600;margin:.75rem 0 .25rem;">La Nueva Vivienda</p><p style="font-size:.85rem;color:var(--gray);line-height:1.6;">Foldable infographic on the new home’s climate resistance, safety, health benefits and upkeep.</p></div></div>
+    <div style="margin-bottom:2rem;">
+      <p style="font-weight:600;margin-bottom:.5rem;">Guía de Comunicación para el Nuevo Proyecto de Vivienda</p>
+      <p style="font-size:.85rem;color:var(--gray);line-height:1.6;margin-bottom:1rem;">The written communication guide that ties it all together: key messages, community meeting scripts and a framework for answering families’ questions.</p>
+      <div style="max-width:420px;"><img src="techo-guide-cover.jpg" alt="Cover page of the communication guide for the new housing project" style="width:100%;display:block;border-radius:6px;border:1px solid var(--light-gray);"></div>
     </div>
   </div>
   <footer>
@@ -2717,70 +2612,36 @@ footer{background:var(--blue-dark)}
     <div class="cvs-hero-inner">
       <div>
         <button class="back-btn" onclick="showAllProjects()">←</button>
-        <div class="cvs-meta">
-          <span>Northwestern University · Theatre</span>
-          <span>2026</span>
-        </div>
-        <h1>Theatre: Root Women</h1>
-        <p class="lead">Add your project tagline here — a one or two sentence description of the production and your role in it.</p>
-        <div class="tag-list">
-          <span class="tag">Theatre</span><span class="tag">Storytelling</span><span class="tag">Performance</span>
-        </div>
+        <div class="cvs-meta"><span>Theatre · Performance</span><span>2026</span></div>
+        <h1>Root Women</h1>
+        <p class="lead"><span class="ph">Add a one-line description of the production.</span></p>
+        <dl class="act-details">
+          <div><dt>Role</dt><dd><span class="ph">Add character name</span></dd></div>
+          <div><dt>Playwright</dt><dd><span class="ph">Add playwright</span></dd></div>
+          <div><dt>Director</dt><dd><span class="ph">Add director</span></dd></div>
+          <div><dt>Company / Venue</dt><dd><span class="ph">Add company or venue</span></dd></div>
+        </dl>
       </div>
-      <div class="cvs-hero-img">
-        <div class="cvs-hero-placeholder">MORE INFO COMING SOON!<br><small>&lt;img src="rootwomen-hero.jpg"&gt;</small></div>
-      </div>
+      <div class="cvs-hero-img"><div class="cvs-hero-placeholder">Add your best production photo<br><small>&lt;img src="rootwomen-hero.jpg"&gt;</small></div></div>
     </div>
   </div>
-  <div class="project-body">
-    <div class="cvs-problem">
-      <div class="cvs-problem-icon"></div>
-      <div>
-        <p class="cvs-problem-label">The Production</p>
-        <p class="cvs-problem-text">MORE INFO COMING SOON!</p>
-      </div>
+  <div class="project-body act-body">
+    <h2>Production Photos</h2>
+    <div class="act-gallery">
+      <div class="img-placeholder act-wide">Add production photo</div>
+      <div class="img-placeholder">Add production photo</div>
+      <div class="img-placeholder">Add production photo</div>
     </div>
-    <h2>The Process</h2>
-    <p style="font-size:0.88rem;color:var(--gray);margin-bottom:1.5rem;margin-top:-0.5rem;">Click each step to learn more ↓</p>
-    <div class="cvs-steps">
-      <div class="cvs-step-card" onclick="toggleStep(this)">
-        <div class="cvs-step-front"><span class="step-pill">Step 1</span><h3>Concept</h3><p>Script analysis · Character development · Research</p><span class="step-arrow">﹀</span></div>
-        <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
-          <p class="step-blurb">MORE INFO COMING SOON!</p>
-        </div>
-      </div>
-      <div class="cvs-step-card" onclick="toggleStep(this)">
-        <div class="cvs-step-front"><span class="step-pill">Step 2</span><h3>Rehearsal</h3><p>Blocking · Character work · Collaboration</p><span class="step-arrow">﹀</span></div>
-        <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
-          <p class="step-blurb">MORE INFO COMING SOON!</p>
-        </div>
-      </div>
-      <div class="cvs-step-card" onclick="toggleStep(this)">
-        <div class="cvs-step-front"><span class="step-pill">Step 3</span><h3>Production</h3><p>Tech week · Costumes · Set &amp; lighting</p><span class="step-arrow">﹀</span></div>
-        <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
-          <p class="step-blurb">MORE INFO COMING SOON!</p>
-        </div>
-      </div>
-      <div class="cvs-step-card" onclick="toggleStep(this)">
-        <div class="cvs-step-front"><span class="step-pill">Step 4</span><h3>Performance</h3><p>Opening night · Run · Reflection</p><span class="step-arrow">﹀</span></div>
-        <div class="cvs-step-detail">
-          <div class="img-grid cols-2" style="margin:0 0 1rem;"><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div><div class="img-placeholder" style="min-height:140px;">MORE INFO COMING SOON!</div></div>
-          <p class="step-blurb">MORE INFO COMING SOON!</p>
-        </div>
-      </div>
+    <blockquote class="act-quote"><span class="ph">Add a line from a director, castmate, or review.</span><cite><span class="ph">Name, role</span></cite></blockquote>
+    <h2>My Approach</h2>
+    <div class="act-prose">
+      <p class="act-lead">I start every role the same way: a close text analysis, then Laban scoring mapped to the beats of each scene.</p>
+      <p>I read the script closely before rehearsal, tracking what the character wants, what they’re avoiding, and how the language moves, and I break each scene into beats. Then I score every beat with Laban’s effort qualities (weight, time, space and flow) so intention becomes something physical: how I move, where I breathe, when I hold still.</p>
+      <p><span class="ph">Add a few sentences about what this work revealed about your character in Root Women.</span></p>
+      <div class="img-placeholder act-figure">Add a page from your scored script<br><small>beats + Laban notes</small></div>
     </div>
-    <h2>Performance</h2>
-    <div class="final-prototypes">
-      <div class="proto-photos">
-        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
-        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
-        <div class="img-placeholder" style="min-height:180px;">Photos coming soon!</div>
-      </div>
-      <p class="proto-blurb">More info coming soon! </p>
-    </div>
+    <h2>In Motion</h2>
+    <div class="img-placeholder act-video">Add a video link or clip from the show<br><small>YouTube or Vimeo embed</small></div>
   </div>
   <footer>
     <h2>Let's Connect! </h2>
