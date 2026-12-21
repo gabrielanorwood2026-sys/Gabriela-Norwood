@@ -1027,6 +1027,19 @@ footer{background:var(--blue-dark)}
 #project-focal .cvs-hero-img,#project-turtles .cvs-hero-img{background:transparent;min-height:0}
 #project-turtles .cvs-hero-placeholder{padding:0;min-height:0;display:block}
 #project-turtles .cvs-hero-placeholder img,#project-focal .cvs-hero-img img{width:100%;height:320px;object-fit:cover;display:block}
+#project-bagel .cvs-hero-img{background:transparent;min-height:0}
+#project-bagel .cvs-hero-placeholder{padding:0;min-height:0;display:block}
+#project-bagel .cvs-hero-placeholder img{width:100%;height:320px;object-fit:cover;display:block}
+#project-theatre2 .cvs-hero-img,#project-focaldownlights .cvs-hero-img{background:transparent;min-height:0}
+#project-theatre2 .cvs-hero-img img,#project-focaldownlights .cvs-hero-img img{width:100%;height:320px;object-fit:cover;display:block}
+.hero-section{position:sticky;top:0;z-index:0}
+.hero-section ~ *{position:relative;z-index:1}
+.timeline-header h3{font-size:1.6rem}
+.timeline-header{margin-bottom:.1rem}
+.color-legend{margin-bottom:.4rem}
+.timeline-scroll{padding-top:1rem}
+.timeline-scroll{padding-top:1rem;padding-bottom:1rem}
+.timeline-event::before{height:27px}
   </style>
 </head>
 <body>
@@ -1083,7 +1096,7 @@ footer{background:var(--blue-dark)}
           <div class="timeline-mid"><div class="year-label">2022</div></div>
           <div class="timeline-events-col" style="--n:2">
             <div class="timeline-event above clickable" style="--i:0" onclick="showPage('about-page')">Start at Northwestern University</div>
-            <div class="timeline-event below clickable" style="--i:1" onclick="showPage('about-page')">Joined ASME Executive Board</div>
+            <div class="timeline-event below clickable" style="--i:1" onclick="showPage('about-page')">IAM3D Hovercat Challenge &amp; Joined ASME Exec Board</div>
           </div>
         </div>
         <div class="timeline-group">
@@ -1113,7 +1126,7 @@ footer{background:var(--blue-dark)}
           <div class="timeline-events-col" style="--n:6">
             <div class="timeline-event above clickable" style="--i:0" onclick="showProject('theatre2')">The Winter Guard Play Scenic Design</div>
             <div class="timeline-event below clickable" style="--i:1" onclick="showProject('turtles')">Snapping Turtles Project</div>
-            <div class="timeline-event above clickable" style="--i:2" onclick="showProject('techo')">TECHO Argentina Summer Internship</div>
+            <div class="timeline-event above clickable" style="--i:2" onclick="showProject('techo')">Summer Internship with TECHO Argentina</div>
             <div class="timeline-event below clickable t" style="--i:3" onclick="showProject('dancenation')">Theatre: Dance Nation</div>
             <div class="timeline-event below clickable t" style="--i:5" onclick="showProject('sisyphus')">Theatre: One Must Imagine Sisyphus Play</div>
             <div class="timeline-event above clickable t" style="--i:4" onclick="showProject('rootwoman')">Theatre: Rootwoman</div>
@@ -1222,7 +1235,11 @@ footer{background:var(--blue-dark)}
       <div class="big-proj-card" onclick="showProject('focal')" data-cat="design mechanical">
         <img src="Skydome Exterior.png" alt="Focal Point">
         <div class="card-empty"><span>💡</span><small><em>Add your photo</em></small></div>
-        <div class="card-overlay"><div class="card-overlay-text">Focal Point Summer Internship</div></div>
+        <div class="card-overlay"><div class="card-overlay-text">Focal Point Summer Internship: Skydome</div></div>
+      </div>
+      <div class="big-proj-card" onclick="showProject('focaldownlights')" data-cat="mechanical">
+        <img src="focal-hero.jpg" alt="Focal Point Summer Internship: Tamper Resistant Downlights">
+        <div class="card-overlay"><div class="card-overlay-text">Focal Point Summer Internship: Tamper Resistant Downlights</div></div>
       </div>
 
       <div class="big-proj-card" onclick="showProject('theatre2')" data-cat="design theatre">
@@ -1384,8 +1401,8 @@ footer{background:var(--blue-dark)}
       <div>
         <button class="back-btn" onclick="showAllProjects()">←</button>
         <div class="cvs-meta">
-          <span>Client: Marks by SGS &amp; Co / CVS</span>
-          <span>Timeline: 16 weeks · March 2025 – June 2025</span>
+          <span>Client: Marks by SGS &amp; Co</span>
+          <span>Timeline: 16 weeks · March 2025 – June</span>
         </div>
         <h1>Liquid Medicine Bottle Dosing</h1>
         <p class="lead">Redesigning CVS liquid medicine packaging to make dosing safer, more accurate, and more sustainable — especially for parents with young children.</p>
@@ -1624,7 +1641,7 @@ footer{background:var(--blue-dark)}
         <button class="back-btn" onclick="showAllProjects()">←</button>
         <div class="cvs-meta">
           <span>Client: Northwestern University Community</span>
-          <span>Timeline: 10 weeks · Spring 2023</span>
+          <span>Timeline: March - June 2023</span>
         </div>
         <h1>Clamp &amp; Cut Bagels</h1>
         <p class="lead">A self-centering bagel slicer that delivers a safe, even, crumb-minimal cut — no exposed blades, no crushed bagels, no fingers near the blade.</p>
@@ -1785,8 +1802,8 @@ footer{background:var(--blue-dark)}
       <div>
         <button class="back-btn" onclick="showAllProjects()">←</button>
         <div class="cvs-meta">
-          <span>Northwestern University · MFG &amp; Design Engineering</span>
-          <span>Timeline: 2026</span>
+          <span>Northwestern University - ME 340-2: Computer Integrated Manufacturing II - CAD/CAM</span>
+          <span>Timeline: January - March 2026</span>
         </div>
         <h1>Snapping Turtles</h1>
         <p class="lead">Designing and manufacturing a two-piece injection-molded plastic turtle — from concept and CAD through mold design, CNC machining, and final production.</p>
@@ -2089,7 +2106,7 @@ footer{background:var(--blue-dark)}
     <div class="cvs-hero-inner">
       <div>
         <button class="back-btn" onclick="showAllProjects()">←</button>
-        <div class="cvs-meta"><span>Northwestern University</span><span>Timeline: 2023</span></div>
+        <div class="cvs-meta"><span>Client: Wagner Historical Farms</span><span>Timeline: 12 weeks - January - March 2023</span></div>
         <h1>Wagner Historical Farm House</h1>
         <p class="lead">Designing a way for visitors with physical mobility disabilities to experience a historic farm house that can’t be updated to ADA standards.</p>
         <div class="tag-list"><span class="tag">Design</span><span class="tag">Accessibility</span><span class="tag">User Testing</span><span class="tag">Laser Cutting</span></div>
@@ -2166,10 +2183,10 @@ footer{background:var(--blue-dark)}
       <div>
         <button class="back-btn" onclick="showAllProjects()">←</button>
         <div class="cvs-meta">
-          <span>Focal Point</span>
-          <span>Timeline: Summer 2025</span>
+          <span>Client: Focal Point</span>
+          <span>Timeline: 8 weeks - June - August 2025</span>
         </div>
-        <h1>Focal Point Internship</h1>
+        <h1>Focal Point Summer Internship: Skydome</h1>
         <p class="lead">Designing architectural LED luminaires for commercial spaces — from CAD modeling to cross-functional design reviews.</p>
         <div class="tag-list"><span class="tag">Industry</span><span class="tag">Lighting Design</span><span class="tag">Collaboration</span><span class="tag">CAD</span></div>
       </div>
@@ -2244,6 +2261,89 @@ footer{background:var(--blue-dark)}
 <!-- ══════════════════════
   THEATRE PROJECT 1
 ══════════════════════ -->
+<!-- FOCAL POINT: TAMPER RESISTANT DOWNLIGHTS -->
+<div id="project-focaldownlights" class="page project-detail-page">
+  <nav>
+    <a href="#" class="nav-logo" onclick="showPage('home-page');return false;">Gabriela Norwood</a>
+    <div class="nav-links"><a href="#" onclick="showAllProjects();return false;">Projects</a><a href="#" onclick="showPage('about-page');return false;">About Me</a>
+      <a href="#" onclick="scrollToFooter();return false;">Connect</a></div>
+  </nav>
+  <div class="cvs-hero">
+    <div class="cvs-hero-inner">
+      <div>
+        <button class="back-btn" onclick="showAllProjects()">←</button>
+        <div class="cvs-meta">
+          <span>Client: Focal Point</span>
+          <span>Timeline: 8 weeks - June - August 2025</span>
+        </div>
+        <h1>Focal Point Summer Internship: Tamper Resistant Downlights</h1>
+        <p class="lead">Designing architectural LED luminaires for commercial spaces — from CAD modeling to cross-functional design reviews.</p>
+        <div class="tag-list"><span class="tag">Industry</span><span class="tag">Lighting Design</span><span class="tag">Collaboration</span><span class="tag">CAD</span></div>
+      </div>
+      <div class="cvs-hero-img">
+        <img src="focal-hero.jpg" alt="Interior of an office with colorful disk pendant lights hanging from the ceiling"><span class="img-credit">*From the Focal Point Website</span>
+      </div>
+    </div>
+  </div>
+  <div class="project-body">
+    <div class="cvs-problem">
+      <div class="cvs-problem-icon">💡</div>
+      <div>
+        <p class="cvs-problem-label">The Challenge</p>
+        <p class="cvs-problem-text"><span class="ph">Add the challenge for this project.</span></p>
+      </div>
+    </div>
+    <h2>The Process</h2>
+    <p style="font-size:0.88rem;color:var(--gray);margin-bottom:1.5rem;margin-top:-0.5rem;">Click each step to learn more ↓</p>
+    <div class="cvs-steps">
+      <div class="cvs-step-card" onclick="toggleStep(this)">
+        <div class="cvs-step-front"><span class="step-pill">Step 1</span><h3>Discover</h3><p><span class="ph">Add a one-line summary</span></p><span class="step-arrow">﹀</span></div>
+        <div class="cvs-step-detail">
+          <p class="step-blurb"><span class="ph">Add a short description of this step.</span></p>
+        </div>
+      </div>
+      <div class="cvs-step-card" onclick="toggleStep(this)">
+        <div class="cvs-step-front"><span class="step-pill">Step 2</span><h3>Research</h3><p><span class="ph">Add a one-line summary</span></p><span class="step-arrow">﹀</span></div>
+        <div class="cvs-step-detail">
+          <p class="step-blurb"><span class="ph">Add a short description of this step.</span></p>
+        </div>
+      </div>
+      <div class="cvs-step-card" onclick="toggleStep(this)">
+        <div class="cvs-step-front"><span class="step-pill">Step 3</span><h3>Design</h3><p><span class="ph">Add a one-line summary</span></p><span class="step-arrow">﹀</span></div>
+        <div class="cvs-step-detail">
+          <p class="step-blurb"><span class="ph">Add a short description of this step.</span></p>
+        </div>
+      </div>
+      <div class="cvs-step-card" onclick="toggleStep(this)">
+        <div class="cvs-step-front"><span class="step-pill">Step 4</span><h3>Review</h3><p><span class="ph">Add a one-line summary</span></p><span class="step-arrow">﹀</span></div>
+        <div class="cvs-step-detail">
+          <p class="step-blurb"><span class="ph">Add a short description of this step.</span></p>
+        </div>
+      </div>
+    </div>
+    <h2>Final Prototypes</h2>
+    <div class="final-prototypes">
+      <div class="conf-tiles"><div class="conf-tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>Final prototype</span></div><div class="conf-tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>Internal design</span></div><div class="conf-tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>Technical drawings</span></div></div>
+      <div class="conf-note">
+        <div class="conf-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
+        <div>
+          <p class="cvs-problem-label">Confidential</p>
+          <p class="proto-blurb" style="margin-bottom:0;">Out of respect for confidentiality, I’m not able to share images of the final prototypes, internal drawings, or the internal design of the fixture. I’d be glad to talk through my process and design decisions in conversation.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer>
+    <h2>Let's Connect! </h2>
+    <div class="footer-links"><a href="your-resume.pdf" target="_blank" class="footer-btn">Resume</a><a href="mailto:gabrielanorwood2026@u.northwestern.edu" class="footer-btn">gabrielanorwood2026@u.northwestern.edu</a><a href="https://www.linkedin.com/in/your-profile" target="_blank" class="footer-btn">LinkedIn</a></div>
+  </footer>
+</div>
+
+
+<!-- ══════════════════════
+  THEATRE PROJECT 1
+══════════════════════ -->
+
 <div id="project-theatre1" class="page project-detail-page">
   <nav>
     <a href="#" class="nav-logo" onclick="showPage('home-page');return false;">Gabriela Norwood</a>
@@ -2339,17 +2439,17 @@ footer{background:var(--blue-dark)}
       <div>
         <button class="back-btn" onclick="showAllProjects()">←</button>
         <div class="cvs-meta">
-          <span>Northwestern University Wave Theatre Board</span>
-          <span>December 2025 - February 2026</span>
+          <span>Client: Northwestern University Wave Theatre Board</span>
+          <span>Timeline: December 2025 - February 2026</span>
         </div>
-        <h1>Sceneic Design for the Winter Guard Play</h1>
+        <h1>Scenic Design for the Winter Guard Play</h1>
         <p class="lead">I designed the overall set and specific set pieces for the production.</p>
         <div class="tag-list">
           <span class="tag">Theatre</span><span class="tag">Storytelling</span><span class="tag">Performance</span>
         </div>
       </div>
       <div class="cvs-hero-img">
-        <div class="cvs-hero-placeholder">MORE INFO COMING SOON!<br><small>&lt;img src="theatre2-hero.jpg"&gt;</small></div>
+        <img src="Opening Card Theatre.jpg" alt="Image of Theatre Set">
       </div>
     </div>
   </div>
@@ -2592,7 +2692,7 @@ footer{background:var(--blue-dark)}
     <div class="cvs-hero-inner">
       <div>
         <button class="back-btn" onclick="showAllProjects()">←</button>
-        <div class="cvs-meta"><span>TECHO Salta, Argentina</span><span>June – August 2026</span></div>
+        <div class="cvs-meta"><span>Client: TECHO Salta, Argentina</span><span>Timeline: 10 weeks June - August 2026</span></div>
         <h1>Summer Internship with TECHO in Salta, Argentina</h1>
         <p class="lead">Helping TECHO introduce and communicate a new housing design to the families, volunteers and staff who will live in and build it.</p>
         <div class="tag-list"><span class="tag">Internship</span><span class="tag">Communication Design</span><span class="tag">Housing</span><span class="tag">Argentina</span></div>
