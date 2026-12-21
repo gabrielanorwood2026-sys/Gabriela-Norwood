@@ -1191,7 +1191,7 @@ footer{background:var(--blue-dark)}
     <div class="color-legend"><span><i class="k1"></i>Engineering &amp; design</span><span><i class="k2"></i>Theatre performance</span></div>
 <div class="filter-tabs">
       <button class="filter-tab active" onclick="filterProjects('all', this)">All</button>
-      <button class="filter-tab" onclick="filterProjects('mechanical', this)">Manufacturing & Mechanical Engineering</button>
+      <button class="filter-tab" onclick="filterProjects('mechanical', this)">Mechanical Engineering</button>
       <button class="filter-tab" onclick="filterProjects('design', this)">Design</button>
       <button class="filter-tab" onclick="filterProjects('theatre', this)">Theatre</button>
     </div>
@@ -2798,8 +2798,23 @@ footer{background:var(--blue-dark)}
     setTimeout(function(){ if(window.centerTimeline) window.centerTimeline(); },60);
     document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
     const el = document.getElementById(id);
-    if (el) { el.classList.add('active'); window.scrollTo(0, 0); }
+    if (el) {
+      el.classList.add('active');
+      if (location.hash !== '#' + id) { location.hash = id; }
+      window.scrollTo(0, 0);
+    }
   }
+  // Remember the current page: reloads and back/forward buttons use the URL hash
+  function pageFromHash() {
+    const id = location.hash.slice(1);
+    const el = id && document.getElementById(id);
+    return (el && el.classList.contains('page')) ? id : null;
+  }
+  window.addEventListener('hashchange', function () {
+    const id = pageFromHash(), cur = document.querySelector('.page.active');
+    if (id && (!cur || cur.id !== id)) showPage(id);
+  });
+  (function () { const id = pageFromHash(); if (id) showPage(id); })();
   function showProject(slug) { showPage('project-' + slug); }
   function showAllProjects() { showPage('all-projects-page'); }
 
