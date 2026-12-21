@@ -1016,6 +1016,17 @@ footer{background:var(--blue-dark)}
 .act-company{margin-bottom:3rem}.act-company img{width:100%;border-radius:6px;display:block}
 .act-prose{max-width:none}
 .act-prose p,.act-prose p .ph{font-family:'Figtree',sans-serif;font-size:1.02rem;line-height:1.85;color:var(--gray);font-style:normal}
+.conf-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.conf-tile{min-height:150px;border:1px dashed var(--sky-mid);border-radius:var(--radius-sm);background:repeating-linear-gradient(135deg,var(--warm-tan) 0 10px,#fff 10px 20px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.55rem;color:var(--blue-dark);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+.conf-tile svg{opacity:.75}
+.conf-note{display:flex;align-items:flex-start;gap:1.2rem;margin-top:1.5rem;padding-top:1.4rem;border-top:1px solid var(--light-gray)}
+.conf-icon{flex:0 0 44px;height:44px;border-radius:50%;background:var(--sky);color:var(--blue-dark);display:flex;align-items:center;justify-content:center}
+@media(max-width:700px){.conf-tiles{grid-template-columns:1fr}}
+.cvs-hero-img{position:relative}
+.img-credit{position:absolute;left:0;right:0;bottom:0;padding:1.2rem .9rem .5rem;font-size:.72rem;letter-spacing:.04em;color:#fff;text-align:right;background:linear-gradient(to top,rgba(20,24,28,.65),transparent)}
+#project-focal .cvs-hero-img,#project-turtles .cvs-hero-img{background:transparent;min-height:0}
+#project-turtles .cvs-hero-placeholder{padding:0;min-height:0;display:block}
+#project-turtles .cvs-hero-placeholder img,#project-focal .cvs-hero-img img{width:100%;height:320px;object-fit:cover;display:block}
   </style>
 </head>
 <body>
@@ -2163,7 +2174,7 @@ footer{background:var(--blue-dark)}
         <div class="tag-list"><span class="tag">Industry</span><span class="tag">Lighting Design</span><span class="tag">Collaboration</span><span class="tag">CAD</span></div>
       </div>
       <div class="cvs-hero-img">
-        <div class="cvs-hero-placeholder"><<img src="focal-hero.jpg"></div>
+        <img src="focal-hero.jpg" alt="Interior of an office with colorful disk pendant lights hanging from the ceiling"><span class="img-credit">*From the Focal Point Website</span>
       </div>
     </div>
   </div>
@@ -2213,12 +2224,14 @@ footer{background:var(--blue-dark)}
     </div>
     <h2>Final Prototypes</h2>
     <div class="final-prototypes">
-      <div class="proto-photos">
-        <div class="img-placeholder" style="min-height:160px;">Final design 1</div>
-        <div class="img-placeholder" style="min-height:160px;">Final design 2</div>
-        <div class="img-placeholder" style="min-height:160px;">Final design 3</div>
+      <div class="conf-tiles"><div class="conf-tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>Final prototype</span></div><div class="conf-tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>Internal design</span></div><div class="conf-tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>Technical drawings</span></div></div>
+      <div class="conf-note">
+        <div class="conf-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
+        <div>
+          <p class="cvs-problem-label">Confidential</p>
+          <p class="proto-blurb" style="margin-bottom:0;">Out of respect for confidentiality, I’m not able to share images of the final prototypes, internal drawings, or the internal design of the fixture. I’d be glad to talk through my process and design decisions in conversation.</p>
+        </div>
       </div>
-      <p class="proto-blurb">Prototype and Final Product pictures are confidential.</p>
     </div>
   </div>
   <footer>
